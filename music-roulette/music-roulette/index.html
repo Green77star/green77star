@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-mood="lively">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#170e24">
+<title>Music Roulette — Spin Your Mood</title>
+<meta name="description" content="Pick a mood, spin a colorful record wheel, and discover recent Hindi hits with official YouTube links.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Music Roulette">
+<meta property="og:title" content="Music Roulette — Hindi Hits 2026">
+<meta property="og:description" content="Six moods, a colorful wheel, and your next favorite Hindi hit. Spin your mood!">
+<meta property="og:url" content="https://music-roulette.fernyturtle2048.chatgpt.site/">
+<meta property="og:image" content="https://music-roulette.fernyturtle2048.chatgpt.site/art/share-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="Music Roulette — a colorful vinyl record wheel against a glowing city skyline">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Music Roulette — Hindi Hits 2026">
+<meta name="twitter:description" content="Six moods, a colorful wheel, and your next favorite Hindi hit. Spin your mood!">
+<meta name="twitter:image" content="https://music-roulette.fernyturtle2048.chatgpt.site/art/share-cover.jpg">
+<link rel="stylesheet" href="style.css?v=11">
+<link rel="preload" href="art/lively.webp" as="image">
+<script src="tracks.js" defer></script>
+<script src="companion.js?v=2" defer></script>
+<script src="app.js?v=9" defer></script>
+<script src="visitors.js?v=3" defer></script>
+</head>
+<body>
+<button class="light-strip return-band" id="top-return" type="button" title="Tap to return to the wheel on this page" aria-label="Slide down YouTube to go back to wheel. Tap here to return to the wheel on this page."><span>Slide down YouTube to go back to wheel</span></button>
+<div class="mood-background" id="mood-background" aria-hidden="true"></div>
+<section id="pip-reserved-space" class="pip-reserved-space" aria-label="Reserved space for floating video" hidden>
+ <div class="pip-reserved-frame"><span class="pip-symbol" aria-hidden="true"></span><span>Space for YouTube PiP</span></div>
+</section>
+<div id="roulette-app">
+<header class="header">
+ <a class="identity" href="./" aria-label="Music Roulette home"><span class="brand-disc" aria-hidden="true"><span></span></span><span class="brand-name">MUSIC<span>ROULETTE</span></span></a>
+ <div class="edition"><span class="edition-dot"></span> HINDI HITS <strong>2026</strong></div>
+ <span class="visitor-counter" id="visitor-counter" data-loading="pending" title="Configured starting count of 5,867 plus new anonymous sessions"><span aria-hidden="true" class="visitor-star">✦</span> <strong id="visitor-count">5,867</strong> <span class="visitor-label">local visits</span></span>
+ <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false" title="Toggle reduced motion">Motion: on</button>
+</header>
+<main>
+<section class="intro">
+ <p class="kicker">SPIN YOUR MOOD</p>
+ <h1 id="mood-title">Good vibes only.</h1>
+ <p id="mood-subtitle">Turn up the color. Let the good times roll.</p>
+</section>
+<section class="mood-picker" aria-label="Choose a mood">
+ <h2>What's your mood?</h2>
+ <div id="moods" class="moods" role="group" aria-label="Six moods"></div>
+</section>
+<section class="studio" aria-label="Music roulette">
+ <div class="wheel-panel">
+  <div class="panel-header"><h2>Spin the record</h2><div class="wheel-actions"><span id="pool-size" class="pool-size"></span><button id="compact-toggle" class="compact-toggle" type="button" aria-pressed="false">Compact view</button></div></div>
+  <div class="wheel-dock">
+   <div class="wheel-shadow" aria-hidden="true"></div>
+   <div class="wheel-pointer" aria-hidden="true"></div>
+   <canvas id="wheel" width="800" height="800" aria-label="Song wheel"></canvas>
+   <button id="spin" class="spin" type="button" aria-label="Spin the song wheel"><span class="spin-icon" aria-hidden="true">▶</span><strong>SPIN</strong><small>THE WHEEL</small></button>
+  </div>
+  <div class="wheel-status" aria-live="polite" id="wheel-status">Tap the center. Discover a song in 10 seconds.</div>
+  <div class="progress-track"><div id="progress"></div></div>
+ </div>
+ <div class="reveal-panel">
+  <div class="panel-header"><h2>Your next track</h2><span id="reveal-badge" class="reveal-badge">READY</span></div>
+  <div class="reveal-art" id="reveal-art">
+   <div class="reveal-shade"></div>
+   <div class="reveal-content">
+    <span class="visual-tag" id="visual-tag">MUSIC ROULETTE</span>
+    <div class="reveal-disc" aria-hidden="true"><div></div></div>
+    <span id="reveal-time" class="reveal-time">10<span>s</span></span>
+   </div>
+  </div>
+  <div id="track-details" class="track-details" aria-live="polite">
+   <h3 id="track-title">Let fate pick the song.</h3>
+   <p id="track-album">Select a mood and spin.</p>
+   <p id="track-artist">We'll reveal a direct official YouTube link.</p>
+  </div>
+  <a id="youtube" class="youtube" href="#" hidden target="_blank" rel="noopener noreferrer"><span class="youtube-icon" aria-hidden="true">▶</span> <span id="youtube-label">Watch on YouTube</span></a>
+  <a id="swipe-watch" class="secondary swipe-watch" href="#" target="_self" rel="noreferrer" hidden>Open YouTube in this tab</a>
+  <a id="bottom-window" class="secondary lower-window" href="#" target="_blank" rel="noopener noreferrer" hidden><span aria-hidden="true">▣</span> <span id="bottom-window-label">Open small YouTube window</span></a>
+  <button id="mini-watch" class="secondary mini-watch-button" type="button" hidden><span aria-hidden="true">▣</span> Float Roulette, then watch</button>
+  <p id="mini-status" class="mini-status" role="status" hidden></p>
+  <p id="watch-note" class="watch-note">Spin to select a song, then open its official YouTube page. Compact view keeps the wheel easy to see.</p>
+  <button id="again" class="secondary" type="button" hidden>Spin again</button>
+ </div>
+</section>
+<section class="collections">
+ <div class="queue">
+  <div class="section-title"><h2>In this mood</h2><span id="track-count"></span></div>
+  <ol id="queue" class="track-list"></ol>
+ </div>
+ <div class="history">
+  <div class="section-title"><h2>Recently spun</h2><button id="clear-history" class="text-btn" type="button" hidden>Clear</button></div>
+  <div id="history" class="history-list"><p class="empty">Your first discovery is one spin away.</p></div>
+ </div>
+</section>
+<footer>
+ <span>Music Roulette · Hindi edition</span>
+ <details><summary>Music sources and credits</summary><p>Current selection curated December 24, 2026. Includes recent Hindi film tracks and a few 2025 releases still prominent in 2026. Moods are editorial categories, not chart classifications.</p><ul><li><a href="https://mirchi.in/stories/music/mirchi-top-20-tum-jeene-ki-wajah-ho-from-yeh-prem-mol-liya-makes-a-smashing-debut/156699896/amp" target="_blank" rel="noopener noreferrer">Mirchi Top 20 · December 19, 2026</a></li><li><a href="https://mirchi.in/stories/music/mirchi-top-20-saawan-aaya-hai-yeh-prem-mol-liya-enters-charts/156506017" target="_blank" rel="noopener noreferrer">Mirchi Top 20 · November 14, 2026</a></li><li><a href="https://www.rediff.com/movies/special/10-best-hindi-songs-of-2026/20261216.htm" target="_blank" rel="noopener noreferrer">Rediff · 10 Best Hindi Songs of 2026</a></li><li><a href="https://rollingstoneindia.com/most-streamed-artists-songs-albums-2026-india/" target="_blank" rel="noopener noreferrer">Rolling Stone India · 2026 streaming highlights</a></li></ul><p>Song titles and credits are from published artist and label listings. All music and videos remain with their respective rights holders. No recordings are stored or embedded. Mood imagery is original AI-generated artwork; it is not official cover art. Spin history is stored only on your device. The visitor counter includes a configured starting total of 5,867 plus new anonymous browser sessions.</p></details>
+</footer>
+</main>
+</div>
+<nav class="roulette-dock" aria-label="Float Roulette">
+  <button class="dock-brand" id="dock-return" type="button" aria-label="Return to the Music Roulette wheel">
+   <span class="brand-disc" aria-hidden="true"><span></span></span>
+   <span class="dock-text"><strong id="dock-title">FLOAT ROULETTE</strong><span id="dock-track">Tap to return to the wheel</span></span>
+  </button>
+  <button class="dock-pip" id="dock-pip" type="button" aria-label="Picture-in-Picture setup" title="Picture-in-Picture setup"><span class="pip-symbol" aria-hidden="true"></span><span>PiP</span></button>
+  <a class="dock-watch" id="dock-watch" href="#" target="_blank" rel="noopener noreferrer" hidden><span aria-hidden="true">▶</span> <span class="dock-watch-text">YouTube<span class="dock-swipe-label">Swipe back</span></span></a>
+  <button class="float-toggle" id="float-toggle" type="button" aria-label="Open floating Music Roulette companion" title="Keep a small Roulette companion window"><span aria-hidden="true">▣</span> Float</button>
+</nav>
+<dialog class="pip-dialog" id="pip-dialog" aria-labelledby="pip-title">
+ <div class="pip-dialog-head">
+  <div><p class="pip-eyebrow">MOBILE VIEW</p><h2 id="pip-title">Picture-in-Picture</h2></div>
+  <button id="pip-close" class="pip-close" aria-label="Close Picture-in-Picture setup" type="button">×</button>
+ </div>
+ <div class="pip-demo" aria-hidden="true">
+  <div class="pip-demo-phone"><div class="pip-demo-video"><i></i><span>YouTube</span></div><div class="pip-demo-wheel"><i></i></div><div class="pip-demo-dock">FLOAT ROULETTE</div></div>
+  <p>Drag the floating video to the reserved space at the top. Keep the wheel and return button below.</p>
+ </div>
+ <p class="pip-current" id="pip-current">Spin the wheel to select a song.</p>
+ <p class="pip-requirement">Music video PiP requires YouTube Premium. Your phone and YouTube manage the floating video.</p>
+ <ol class="pip-steps">
+  <li>Enable Picture-in-Picture in your phone and YouTube settings.</li>
+  <li>Open your chosen song in the YouTube app.</li>
+  <li>Use the Home gesture while viewing. Return to your browser using the app switcher, then move the small video window to the top.</li>
+ </ol>
+ <details class="pip-device"><summary>iPhone &amp; iPad settings</summary><p>Settings → General → Picture in Picture → Start PiP Automatically. In YouTube: Settings → Playback → Picture-in-Picture.</p></details>
+ <details class="pip-device"><summary>Android settings</summary><p>Settings → Apps → YouTube → Picture-in-Picture → Allow. In YouTube: Settings → Playback → Picture-in-Picture.</p></details>
+ <div class="pip-commands">
+  <a class="youtube pip-launch" id="pip-launch" href="#" target="_blank" rel="noopener noreferrer" hidden>Open selected song on YouTube</a>
+  <button id="pip-reserve" class="pip-spin pip-reserve" type="button">Reserve space at the top</button>
+  <button id="pip-spin" class="pip-spin" type="button">Return to wheel</button>
+ </div>
+ <a class="pip-help" href="https://support.google.com/youtube/answer/7552722" target="_blank" rel="noopener noreferrer">YouTube's official PiP help</a>
+</dialog>
+<a id="dps-home-link" href="https://green77star.github.io/green77star/" aria-label="Return to DPS Digital Publishing Studio" style="position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:max(12px,env(safe-area-inset-left));z-index:2147483640;padding:10px 15px;border:1px solid #c8deae;border-radius:24px;background:#153b32;color:#fff;font:600 13px/1.2 system-ui,sans-serif;text-decoration:none;box-shadow:0 3px 14px #0004;display:inline-flex;align-items:center;gap:6px">⌂ DPS Home</a></body>
+</html>

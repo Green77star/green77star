@@ -1,0 +1,560 @@
+@Steven Spielberg|US
+1975|Jaws|T|Roy Scheider|Fear beneath the surface
+1977|Close Encounters of the Third Kind|S|Richard Dreyfuss|Contact and wonder
+1981|Raiders of the Lost Ark|V|Harrison Ford|Ancient mystery and adventure
+1982|E.T. the Extra-Terrestrial|S|Henry Thomas|Friendship across worlds
+1993|Jurassic Park|S|Sam Neill|Science meets nature
+1993|Schindler's List|P|Liam Neeson|Courage and survival
+1998|Saving Private Ryan|P|Tom Hanks|Sacrifice and duty
+2002|Catch Me If You Can|C|Leonardo DiCaprio|Identity and deception
+2004|The Terminal|D|Tom Hanks|Belonging and hope
+2018|Ready Player One|S|Tye Sheridan|Virtual worlds and identity
+@Christopher Nolan|UK/US
+1998|Following|T|Jeremy Theobald|Obsession and deception
+2000|Memento|T|Guy Pearce|Memory and identity
+2002|Insomnia|T|Al Pacino|Guilt and conscience
+2005|Batman Begins|A|Christian Bale|Fear and justice
+2006|The Prestige|T|Hugh Jackman|Rivalry and obsession
+2008|The Dark Knight|A|Christian Bale|Chaos and moral choices
+2010|Inception|S|Leonardo DiCaprio|Dreams and reality
+2014|Interstellar|S|Matthew McConaughey|Love across time
+2017|Dunkirk|P|Fionn Whitehead|Survival and rescue
+2023|Oppenheimer|P|Cillian Murphy|Science and responsibility
+@Martin Scorsese|US
+1973|Mean Streets|D|Harvey Keitel|Loyalty and guilt
+1976|Taxi Driver|T|Robert De Niro|Isolation and alienation
+1980|Raging Bull|D|Robert De Niro|Pride and self-destruction
+1982|The King of Comedy|C|Robert De Niro|Fame and obsession
+1990|Goodfellas|D|Ray Liotta|Ambition and consequence
+1995|Casino|D|Robert De Niro|Power and betrayal
+2002|Gangs of New York|P|Leonardo DiCaprio|Identity and rivalry
+2006|The Departed|T|Leonardo DiCaprio|Double lives and loyalty
+2011|Hugo|V|Asa Butterfield|Cinema and discovery
+2019|The Irishman|D|Robert De Niro|Memory and loyalty
+@Francis Ford Coppola|US
+1969|The Rain People|D|Shirley Knight|Freedom and loneliness
+1972|The Godfather|D|Marlon Brando|Family and power
+1974|The Godfather Part II|D|Al Pacino|Legacy and corruption
+1974|The Conversation|T|Gene Hackman|Privacy and paranoia
+1979|Apocalypse Now|P|Martin Sheen|War and moral darkness
+1983|The Outsiders|D|C. Thomas Howell|Class and belonging
+1983|Rumble Fish|D|Matt Dillon|Brotherhood and identity
+1986|Peggy Sue Got Married|R|Kathleen Turner|Second chances
+1992|Bram Stoker's Dracula|H|Gary Oldman|Desire and immortality
+1997|The Rainmaker|D|Matt Damon|Justice and integrity
+@Alfred Hitchcock|UK/US
+1935|The 39 Steps|T|Robert Donat|Pursuit and mistaken identity
+1938|The Lady Vanishes|T|Margaret Lockwood|Mystery on a train
+1940|Rebecca|T|Joan Fontaine|Memory and jealousy
+1943|Shadow of a Doubt|T|Teresa Wright|Family and hidden secrets
+1946|Notorious|T|Ingrid Bergman|Trust and espionage
+1951|Strangers on a Train|T|Farley Granger|Chance and consequence
+1954|Rear Window|T|James Stewart|Curiosity and suspicion
+1958|Vertigo|T|James Stewart|Obsession and illusion
+1959|North by Northwest|T|Cary Grant|Identity and intrigue
+1960|Psycho|H|Anthony Perkins|Secrets and suspense
+@Stanley Kubrick|UK/US
+1956|The Killing|T|Sterling Hayden|Plans and chance
+1957|Paths of Glory|P|Kirk Douglas|Justice and authority
+1960|Spartacus|P|Kirk Douglas|Freedom and resistance
+1962|Lolita|D|James Mason|Obsession and manipulation
+1964|Dr. Strangelove|C|Peter Sellers|Absurdity and power
+1968|2001: A Space Odyssey|S|Keir Dullea|Humanity and evolution
+1971|A Clockwork Orange|S|Malcolm McDowell|Choice and control
+1975|Barry Lyndon|P|Ryan O'Neal|Ambition and fate
+1980|The Shining|H|Jack Nicholson|Isolation and dread
+1987|Full Metal Jacket|P|Matthew Modine|War and dehumanization
+@Ridley Scott|UK/US
+1977|The Duellists|P|Keith Carradine|Honor and obsession
+1979|Alien|H|Sigourney Weaver|Survival in space
+1982|Blade Runner|S|Harrison Ford|Humanity and memory
+1985|Legend|F|Tom Cruise|Light versus darkness
+1991|Thelma & Louise|D|Susan Sarandon|Freedom and friendship
+2000|Gladiator|P|Russell Crowe|Honor and revenge
+2001|Black Hawk Down|P|Josh Hartnett|Duty and survival
+2005|Kingdom of Heaven|P|Orlando Bloom|Faith and coexistence
+2015|The Martian|S|Matt Damon|Ingenuity and survival
+2021|The Last Duel|P|Jodie Comer|Truth and power
+@James Cameron|US
+1984|The Terminator|S|Arnold Schwarzenegger|Fate and technology
+1986|Aliens|S|Sigourney Weaver|Protection and survival
+1989|The Abyss|S|Ed Harris|Discovery and sacrifice
+1991|Terminator 2: Judgment Day|S|Linda Hamilton|Choice and redemption
+1994|True Lies|A|Arnold Schwarzenegger|Secrets and trust
+1997|Titanic|R|Kate Winslet|Love and loss
+2009|Avatar|S|Sam Worthington|Nature and belonging
+2022|Avatar: The Way of Water|S|Zoe Saldaña|Family and adaptation
+@Quentin Tarantino|US
+1992|Reservoir Dogs|T|Harvey Keitel|Trust and betrayal
+1994|Pulp Fiction|D|John Travolta|Chance and redemption
+1997|Jackie Brown|T|Pam Grier|Resourcefulness and survival
+2003|Kill Bill: Volume 1|A|Uma Thurman|Revenge and resolve
+2004|Kill Bill: Volume 2|A|Uma Thurman|Revenge and closure
+2007|Death Proof|T|Kurt Russell|Danger and defiance
+2009|Inglourious Basterds|P|Brad Pitt|Resistance and revenge
+2012|Django Unchained|P|Jamie Foxx|Freedom and justice
+2015|The Hateful Eight|T|Samuel L. Jackson|Distrust and prejudice
+2019|Once Upon a Time in Hollywood|D|Leonardo DiCaprio|Nostalgia and friendship
+@David Fincher|US
+1995|Seven|T|Brad Pitt|Morality and obsession
+1997|The Game|T|Michael Douglas|Control and uncertainty
+1999|Fight Club|D|Edward Norton|Identity and consumerism
+2002|Panic Room|T|Jodie Foster|Protection and survival
+2007|Zodiac|T|Jake Gyllenhaal|Obsession and uncertainty
+2008|The Curious Case of Benjamin Button|R|Brad Pitt|Time and love
+2010|The Social Network|D|Jesse Eisenberg|Ambition and isolation
+2011|The Girl with the Dragon Tattoo|T|Rooney Mara|Secrets and justice
+2014|Gone Girl|T|Rosamund Pike|Marriage and manipulation
+2023|The Killer|T|Michael Fassbender|Control and consequence
+@Wes Anderson|US
+1996|Bottle Rocket|C|Owen Wilson|Friendship and dreams
+1998|Rushmore|C|Jason Schwartzman|Ambition and growing up
+2001|The Royal Tenenbaums|C|Gene Hackman|Family and failure
+2004|The Life Aquatic with Steve Zissou|C|Bill Murray|Grief and adventure
+2007|The Darjeeling Limited|C|Owen Wilson|Brotherhood and reconciliation
+2009|Fantastic Mr. Fox|N|George Clooney|Family and ingenuity
+2012|Moonrise Kingdom|R|Jared Gilman|Young love and escape
+2014|The Grand Budapest Hotel|C|Ralph Fiennes|Friendship and nostalgia
+2018|Isle of Dogs|N|Bryan Cranston|Loyalty and belonging
+2023|Asteroid City|C|Jason Schwartzman|Grief and meaning
+@Steven Soderbergh|US
+1989|Sex, Lies, and Videotape|D|James Spader|Intimacy and honesty
+1998|Out of Sight|T|George Clooney|Attraction and loyalty
+2000|Erin Brockovich|D|Julia Roberts|Justice and determination
+2000|Traffic|D|Michael Douglas|Policy and consequence
+2001|Ocean's Eleven|T|George Clooney|Teamwork and deception
+2002|Solaris|S|George Clooney|Memory and grief
+2004|Ocean's Twelve|T|Brad Pitt|Rivalry and cleverness
+2007|Ocean's Thirteen|T|George Clooney|Loyalty and payback
+2011|Contagion|T|Matt Damon|Science and society
+2013|Side Effects|T|Rooney Mara|Trust and manipulation
+@Clint Eastwood|US
+1971|Play Misty for Me|T|Clint Eastwood|Obsession and boundaries
+1976|The Outlaw Josey Wales|V|Clint Eastwood|Loss and reinvention
+1992|Unforgiven|D|Clint Eastwood|Violence and redemption
+1995|The Bridges of Madison County|R|Meryl Streep|Love and choices
+2003|Mystic River|T|Sean Penn|Grief and trust
+2004|Million Dollar Baby|D|Hilary Swank|Dreams and dignity
+2006|Letters from Iwo Jima|P|Ken Watanabe|Duty and humanity
+2008|Gran Torino|D|Clint Eastwood|Prejudice and change
+2009|Invictus|P|Morgan Freeman|Unity and leadership
+2016|Sully|D|Tom Hanks|Judgment and courage
+@Denis Villeneuve|Canada/US
+1998|August 32nd on Earth|D|Pascale Bussières|Chance and existence
+2000|Maelström|D|Marie-Josée Croze|Guilt and renewal
+2009|Polytechnique|D|Karine Vanasse|Grief and remembrance
+2010|Incendies|D|Lubna Azabal|Family and memory
+2013|Prisoners|T|Hugh Jackman|Desperation and morality
+2013|Enemy|T|Jake Gyllenhaal|Identity and duality
+2015|Sicario|T|Emily Blunt|Ethics and ambiguity
+2016|Arrival|S|Amy Adams|Communication and time
+2017|Blade Runner 2049|S|Ryan Gosling|Identity and humanity
+2021|Dune|S|Timothée Chalamet|Power and destiny
+2024|Dune: Part Two|S|Timothée Chalamet|Faith and power
+@Tim Burton|US
+1985|Pee-wee's Big Adventure|C|Paul Reubens|Individuality and adventure
+1988|Beetlejuice|F|Michael Keaton|Death and eccentricity
+1989|Batman|A|Michael Keaton|Identity and justice
+1990|Edward Scissorhands|F|Johnny Depp|Difference and acceptance
+1992|Batman Returns|A|Michael Keaton|Outsiders and power
+1994|Ed Wood|D|Johnny Depp|Passion and creativity
+1999|Sleepy Hollow|H|Johnny Depp|Superstition and mystery
+2003|Big Fish|F|Ewan McGregor|Storytelling and family
+2005|Charlie and the Chocolate Factory|F|Freddie Highmore|Imagination and kindness
+2010|Alice in Wonderland|F|Mia Wasikowska|Courage and imagination
+@Peter Jackson|New Zealand
+1987|Bad Taste|H|Peter Jackson|Absurd alien horror
+1992|Braindead|H|Timothy Balme|Chaos and horror comedy
+1994|Heavenly Creatures|D|Melanie Lynskey|Friendship and fantasy
+1996|The Frighteners|H|Michael J. Fox|Ghosts and redemption
+2001|The Lord of the Rings: The Fellowship of the Ring|F|Elijah Wood|Friendship and courage
+2002|The Lord of the Rings: The Two Towers|F|Elijah Wood|Hope and resistance
+2003|The Lord of the Rings: The Return of the King|F|Viggo Mortensen|Sacrifice and victory
+2005|King Kong|V|Naomi Watts|Beauty and exploitation
+2009|The Lovely Bones|D|Saoirse Ronan|Grief and healing
+2012|The Hobbit: An Unexpected Journey|F|Martin Freeman|Courage and adventure
+@Hayao Miyazaki|Japan
+1979|The Castle of Cagliostro|N|Yasuo Yamada|Adventure and ingenuity
+1984|Nausicaä of the Valley of the Wind|N|Sumi Shimamoto|Nature and peace
+1986|Castle in the Sky|N|Mayumi Tanaka|Friendship and discovery
+1988|My Neighbor Totoro|N|Noriko Hidaka|Childhood and wonder
+1989|Kiki's Delivery Service|N|Minami Takayama|Independence and confidence
+1992|Porco Rosso|N|Shūichirō Moriyama|Honor and freedom
+1997|Princess Mononoke|N|Yōji Matsuda|Nature and conflict
+2001|Spirited Away|N|Rumi Hiiragi|Courage and identity
+2004|Howl's Moving Castle|N|Chieko Baisho|Love and war
+2008|Ponyo|N|Yuria Nara|Friendship and magic
+2013|The Wind Rises|N|Hideaki Anno|Dreams and consequences
+2023|The Boy and the Heron|N|Soma Santoki|Loss and wonder
+@Akira Kurosawa|Japan
+1948|Drunken Angel|D|Takashi Shimura|Compassion and redemption
+1949|Stray Dog|T|Toshiro Mifune|Duty and desperation
+1950|Rashomon|D|Toshiro Mifune|Truth and perspective
+1952|Ikiru|D|Takashi Shimura|Meaning and mortality
+1954|Seven Samurai|V|Toshiro Mifune|Honor and solidarity
+1957|Throne of Blood|P|Toshiro Mifune|Ambition and fate
+1958|The Hidden Fortress|V|Toshiro Mifune|Loyalty and adventure
+1961|Yojimbo|A|Toshiro Mifune|Justice and cunning
+1963|High and Low|T|Toshiro Mifune|Class and morality
+1985|Ran|P|Tatsuya Nakadai|Power and betrayal
+@Ingmar Bergman|Sweden
+1949|Thirst|D|Eva Henning|Relationships and memory
+1955|Smiles of a Summer Night|C|Ulla Jacobsson|Desire and comedy
+1957|The Seventh Seal|F|Max von Sydow|Faith and mortality
+1957|Wild Strawberries|D|Victor Sjöström|Memory and reconciliation
+1961|Through a Glass Darkly|D|Harriet Andersson|Family and faith
+1963|Winter Light|D|Gunnar Björnstrand|Doubt and loneliness
+1966|Persona|D|Liv Ullmann|Identity and silence
+1968|Shame|D|Liv Ullmann|War and relationships
+1972|Cries and Whispers|D|Harriet Andersson|Sisterhood and mortality
+1982|Fanny and Alexander|D|Bertil Guve|Family and imagination
+@Federico Fellini|Italy
+1950|Variety Lights|D|Peppino De Filippo|Ambition and performance
+1952|The White Sheik|C|Alberto Sordi|Fantasy and reality
+1953|I Vitelloni|D|Alberto Sordi|Youth and stagnation
+1954|La Strada|D|Giulietta Masina|Compassion and suffering
+1957|Nights of Cabiria|D|Giulietta Masina|Hope and resilience
+1960|La Dolce Vita|D|Marcello Mastroianni|Fame and emptiness
+1963|8½|D|Marcello Mastroianni|Creativity and identity
+1965|Juliet of the Spirits|F|Giulietta Masina|Liberation and imagination
+1973|Amarcord|C|Magali Noël|Memory and community
+1986|Ginger and Fred|D|Giulietta Masina|Art and nostalgia
+@Billy Wilder|US
+1944|Double Indemnity|T|Barbara Stanwyck|Greed and betrayal
+1945|The Lost Weekend|D|Ray Milland|Addiction and dignity
+1950|Sunset Boulevard|D|Gloria Swanson|Fame and illusion
+1951|Ace in the Hole|D|Kirk Douglas|Media and exploitation
+1953|Stalag 17|P|William Holden|Survival and suspicion
+1954|Sabrina|R|Audrey Hepburn|Love and class
+1955|The Seven Year Itch|C|Marilyn Monroe|Temptation and fantasy
+1957|Witness for the Prosecution|T|Charles Laughton|Justice and deception
+1959|Some Like It Hot|C|Marilyn Monroe|Identity and comedy
+1960|The Apartment|R|Jack Lemmon|Loneliness and integrity
+@David Lean|UK
+1945|Brief Encounter|R|Celia Johnson|Love and restraint
+1946|Great Expectations|D|John Mills|Ambition and identity
+1948|Oliver Twist|D|Alec Guinness|Injustice and survival
+1950|Madeleine|D|Ann Todd|Love and suspicion
+1952|The Sound Barrier|D|Ralph Richardson|Innovation and sacrifice
+1955|Summertime|R|Katharine Hepburn|Love and independence
+1957|The Bridge on the River Kwai|P|Alec Guinness|Duty and obsession
+1962|Lawrence of Arabia|P|Peter O'Toole|Identity and ambition
+1965|Doctor Zhivago|R|Omar Sharif|Love amid upheaval
+1984|A Passage to India|D|Judy Davis|Prejudice and misunderstanding
+@Robert Zemeckis|US
+1978|I Wanna Hold Your Hand|C|Nancy Allen|Fandom and youth
+1980|Used Cars|C|Kurt Russell|Ambition and absurdity
+1984|Romancing the Stone|V|Kathleen Turner|Romance and adventure
+1985|Back to the Future|S|Michael J. Fox|Time and family
+1988|Who Framed Roger Rabbit|N|Bob Hoskins|Mystery and teamwork
+1989|Back to the Future Part II|S|Michael J. Fox|Choice and consequences
+1990|Back to the Future Part III|S|Michael J. Fox|Friendship and adventure
+1994|Forrest Gump|D|Tom Hanks|Life and kindness
+1997|Contact|S|Jodie Foster|Science and belief
+2000|Cast Away|V|Tom Hanks|Survival and hope
+@Ron Howard|US
+1984|Splash|R|Tom Hanks|Love and difference
+1985|Cocoon|S|Don Ameche|Aging and wonder
+1988|Willow|F|Warwick Davis|Courage and destiny
+1989|Parenthood|C|Steve Martin|Family and imperfection
+1992|Far and Away|R|Tom Cruise|Dreams and migration
+1995|Apollo 13|P|Tom Hanks|Teamwork and ingenuity
+1996|Ransom|T|Mel Gibson|Family and resolve
+2000|How the Grinch Stole Christmas|F|Jim Carrey|Community and kindness
+2001|A Beautiful Mind|D|Russell Crowe|Genius and resilience
+2005|Cinderella Man|D|Russell Crowe|Family and perseverance
+2013|Rush|D|Chris Hemsworth|Rivalry and excellence
+@Guy Ritchie|UK
+1998|Lock, Stock and Two Smoking Barrels|T|Jason Flemyng|Chance and schemes
+2000|Snatch|C|Brad Pitt|Greed and coincidence
+2005|Revolver|T|Jason Statham|Ego and deception
+2008|RocknRolla|T|Gerard Butler|Power and schemes
+2009|Sherlock Holmes|T|Robert Downey Jr.|Reason and intrigue
+2011|Sherlock Holmes: A Game of Shadows|T|Robert Downey Jr.|Strategy and friendship
+2015|The Man from U.N.C.L.E.|A|Henry Cavill|Espionage and teamwork
+2017|King Arthur: Legend of the Sword|F|Charlie Hunnam|Destiny and power
+2019|Aladdin|F|Mena Massoud|Love and identity
+2019|The Gentlemen|T|Matthew McConaughey|Ambition and schemes
+@Ang Lee|Taiwan/US
+1991|Pushing Hands|D|Sihung Lung|Family and adaptation
+1993|The Wedding Banquet|C|Winston Chao|Tradition and identity
+1994|Eat Drink Man Woman|D|Sihung Lung|Family and change
+1995|Sense and Sensibility|R|Emma Thompson|Love and restraint
+1997|The Ice Storm|D|Kevin Kline|Family and alienation
+2000|Crouching Tiger, Hidden Dragon|A|Michelle Yeoh|Honor and desire
+2003|Hulk|A|Eric Bana|Anger and identity
+2005|Brokeback Mountain|R|Heath Ledger|Love and repression
+2007|Lust, Caution|T|Tang Wei|Desire and espionage
+2012|Life of Pi|V|Suraj Sharma|Faith and survival
+@Satyajit Ray|India · Bengali
+1955|Pather Panchali|D|Subir Banerjee|Childhood and poverty
+1956|Aparajito|D|Pinaki Sengupta|Growth and loss
+1958|The Music Room|D|Chhabi Biswas|Art and decline
+1959|Apur Sansar|D|Soumitra Chatterjee|Family and renewal
+1960|Devi|D|Sharmila Tagore|Faith and patriarchy
+1963|Mahanagar|D|Madhabi Mukherjee|Work and independence
+1964|Charulata|D|Madhabi Mukherjee|Loneliness and creativity
+1966|Nayak|D|Uttam Kumar|Fame and self-reflection
+1969|Goopy Gyne Bagha Byne|F|Tapen Chatterjee|Friendship and magic
+1977|Shatranj Ke Khilari|P|Sanjeev Kumar|Power and complacency
+@Mani Ratnam|India · Tamil
+1986|Mouna Ragam|R|Revathi|Love and healing
+1987|Nayakan|D|Kamal Haasan|Power and family
+1988|Agni Natchathiram|D|Karthik|Brotherhood and rivalry
+1989|Geethanjali|R|Nagarjuna|Love and mortality
+1990|Anjali|D|Shamili|Family and acceptance
+1991|Thalapathi|D|Rajinikanth|Friendship and loyalty
+1992|Roja|R|Arvind Swamy|Love and national conflict
+1995|Bombay|R|Manisha Koirala|Love and communal harmony
+1997|Iruvar|D|Mohanlal|Friendship and politics
+2000|Alaipayuthey|R|R. Madhavan|Marriage and maturity
+2002|Kannathil Muthamittal|D|P. S. Keerthana|Identity and family
+2007|Guru|D|Abhishek Bachchan|Ambition and enterprise
+2022|Ponniyin Selvan: I|P|Vikram|Dynasty and intrigue
+2023|Ponniyin Selvan: II|P|Aishwarya Rai Bachchan|Loyalty and tragedy
+@K. Balachander|India · Tamil
+1969|Iru Kodugal|D|Gemini Ganesan|Family and duty
+1974|Aval Oru Thodar Kathai|D|Sujatha|Independence and duty
+1975|Apoorva Raagangal|D|Kamal Haasan|Love and convention
+1977|Avargal|D|Sujatha|Independence and relationships
+1978|Thappu Thalangal|D|Rajinikanth|Society and redemption
+1980|Varumayin Niram Sivappu|D|Kamal Haasan|Unemployment and dignity
+1981|Thillu Mullu|C|Rajinikanth|Identity and comedy
+1981|Ek Duuje Ke Liye|R|Kamal Haasan|Love across cultures
+1985|Sindhu Bhairavi|M|Sivakumar|Music and relationships
+1987|Manathil Uruthi Vendum|D|Suhasini|Resilience and independence
+@Shankar|India · Tamil
+1993|Gentleman|A|Arjun Sarja|Justice and education
+1994|Kadhalan|R|Prabhu Deva|Love and obstacles
+1996|Indian|A|Kamal Haasan|Corruption and conscience
+1998|Jeans|R|Prashanth|Love and mistaken identity
+1999|Mudhalvan|D|Arjun Sarja|Leadership and responsibility
+2003|Boys|M|Siddharth|Youth and ambition
+2005|Anniyan|T|Vikram|Justice and identity
+2007|Sivaji: The Boss|A|Rajinikanth|Wealth and reform
+2010|Enthiran|S|Rajinikanth|Technology and emotion
+2018|2.0|S|Rajinikanth|Technology and nature
+@Bharathiraja|India · Tamil
+1977|16 Vayathinile|D|Sridevi|Rural dreams and hardship
+1978|Kizhakke Pogum Rail|R|Radhika|Love and village tradition
+1978|Sigappu Rojakkal|T|Kamal Haasan|Trauma and secrets
+1979|Puthiya Vaarpugal|R|Bhagyaraj|Love and social change
+1981|Alaigal Oivathillai|R|Karthik|Love and prejudice
+1983|Mann Vasanai|D|Pandiyan|Rural life and duty
+1985|Muthal Mariyathai|D|Sivaji Ganesan|Dignity and affection
+1987|Vedham Pudhithu|D|Sathyaraj|Caste and humanity
+1993|Kizhakku Cheemayile|D|Vijayakumar|Family and tradition
+1994|Karuthamma|D|Rajashree|Gender and injustice
+@Vetrimaaran|India · Tamil
+2007|Polladhavan|A|Dhanush|Identity and survival
+2011|Aadukalam|D|Dhanush|Loyalty and rivalry
+2015|Visaaranai|T|Dinesh|Justice and authority
+2018|Vada Chennai|D|Dhanush|Loyalty and consequence
+2019|Asuran|D|Dhanush|Family and injustice
+2023|Viduthalai Part 1|D|Soori|Authority and conscience
+2024|Viduthalai Part 2|D|Vijay Sethupathi|Ideals and resistance
+@Lokesh Kanagaraj|India · Tamil
+2017|Maanagaram|T|Sundeep Kishan|Chance and city lives
+2019|Kaithi|A|Karthi|Duty and redemption
+2021|Master|A|Vijay|Mentorship and justice
+2022|Vikram|A|Kamal Haasan|Loyalty and justice
+2023|Leo|A|Vijay|Identity and family
+@Raj Kapoor|India · Hindi
+1948|Aag|D|Raj Kapoor|Art and obsession
+1949|Barsaat|R|Raj Kapoor|Love and devotion
+1951|Awaara|D|Raj Kapoor|Class and justice
+1955|Shree 420|C|Raj Kapoor|Ambition and integrity
+1964|Sangam|R|Raj Kapoor|Friendship and sacrifice
+1970|Mera Naam Joker|D|Raj Kapoor|Art and heartbreak
+1973|Bobby|R|Rishi Kapoor|Love and class
+1978|Satyam Shivam Sundaram|R|Zeenat Aman|Beauty and devotion
+1982|Prem Rog|D|Rishi Kapoor|Tradition and compassion
+1985|Ram Teri Ganga Maili|D|Mandakini|Innocence and exploitation
+@Yash Chopra|India · Hindi
+1959|Dhool Ka Phool|D|Mala Sinha|Compassion and prejudice
+1961|Dharmputra|D|Shashi Kapoor|Identity and tolerance
+1965|Waqt|D|Sunil Dutt|Family and fate
+1969|Ittefaq|T|Rajesh Khanna|Mystery and suspicion
+1975|Deewaar|D|Amitabh Bachchan|Brotherhood and morality
+1976|Kabhi Kabhie|R|Amitabh Bachchan|Love and memory
+1978|Trishul|D|Amitabh Bachchan|Family and ambition
+1981|Silsila|R|Rekha|Love and duty
+1989|Chandni|R|Sridevi|Love and separation
+1993|Darr|T|Shah Rukh Khan|Obsession and fear
+1997|Dil To Pagal Hai|M|Madhuri Dixit|Dance and destiny
+2004|Veer-Zaara|R|Shah Rukh Khan|Love across borders
+2012|Jab Tak Hai Jaan|R|Shah Rukh Khan|Love and promises
+@Rajkumar Hirani|India · Hindi
+2003|Munna Bhai M.B.B.S.|C|Sanjay Dutt|Empathy and medicine
+2006|Lage Raho Munna Bhai|C|Sanjay Dutt|Kindness and nonviolence
+2009|3 Idiots|C|Aamir Khan|Friendship and education
+2014|PK|C|Aamir Khan|Faith and questioning
+2018|Sanju|D|Ranbir Kapoor|Fame and redemption
+2023|Dunki|D|Shah Rukh Khan|Migration and friendship
+@Sanjay Leela Bhansali|India · Hindi
+1996|Khamoshi: The Musical|M|Manisha Koirala|Music and family
+1999|Hum Dil De Chuke Sanam|R|Aishwarya Rai Bachchan|Love and sacrifice
+2002|Devdas|R|Shah Rukh Khan|Love and heartbreak
+2005|Black|D|Rani Mukerji|Learning and resilience
+2007|Saawariya|R|Ranbir Kapoor|Hope and longing
+2010|Guzaarish|D|Hrithik Roshan|Dignity and freedom
+2013|Goliyon Ki Raasleela Ram-Leela|R|Deepika Padukone|Love and rivalry
+2015|Bajirao Mastani|P|Ranveer Singh|Love and duty
+2018|Padmaavat|P|Deepika Padukone|Power and honor
+2022|Gangubai Kathiawadi|D|Alia Bhatt|Dignity and leadership
+@S. S. Rajamouli|India · Telugu
+2001|Student No. 1|D|N. T. Rama Rao Jr.|Redemption and education
+2003|Simhadri|A|N. T. Rama Rao Jr.|Loyalty and justice
+2004|Sye|A|Nithiin|Teamwork and rivalry
+2005|Chatrapathi|A|Prabhas|Family and solidarity
+2006|Vikramarkudu|A|Ravi Teja|Justice and identity
+2007|Yamadonga|F|N. T. Rama Rao Jr.|Fate and humor
+2009|Magadheera|F|Ram Charan|Love and reincarnation
+2012|Eega|F|Nani|Love and revenge
+2015|Baahubali: The Beginning|F|Prabhas|Destiny and power
+2017|Baahubali 2: The Conclusion|F|Prabhas|Loyalty and justice
+2022|RRR|A|Ram Charan|Friendship and rebellion
+@Priyadarshan|India · Malayalam/Hindi
+1986|Thalavattam|D|Mohanlal|Care and compassion
+1988|Chithram|C|Mohanlal|Love and deception
+1991|Kilukkam|C|Mohanlal|Friendship and humor
+1993|Thenmavin Kombath|R|Mohanlal|Love and misunderstanding
+1994|Minnaram|C|Mohanlal|Memory and romance
+1996|Kaalapani|P|Mohanlal|Freedom and sacrifice
+1997|Virasat|D|Anil Kapoor|Tradition and responsibility
+2000|Hera Pheri|C|Akshay Kumar|Friendship and schemes
+2003|Hungama|C|Akshaye Khanna|Confusion and romance
+2007|Bhool Bhulaiyaa|T|Akshay Kumar|Mystery and perception
+@Wong Kar-wai|Hong Kong
+1988|As Tears Go By|D|Andy Lau|Loyalty and love
+1990|Days of Being Wild|D|Leslie Cheung|Identity and longing
+1994|Chungking Express|R|Faye Wong|Chance and loneliness
+1994|Ashes of Time|V|Leslie Cheung|Memory and regret
+1995|Fallen Angels|D|Leon Lai|Isolation and connection
+1997|Happy Together|R|Tony Leung Chiu-wai|Love and distance
+2000|In the Mood for Love|R|Maggie Cheung|Longing and restraint
+2004|2046|R|Tony Leung Chiu-wai|Memory and desire
+2007|My Blueberry Nights|R|Norah Jones|Heartbreak and renewal
+2013|The Grandmaster|A|Tony Leung Chiu-wai|Discipline and legacy
+@Bong Joon-ho|South Korea
+2000|Barking Dogs Never Bite|C|Lee Sung-jae|Absurdity and alienation
+2003|Memories of Murder|T|Song Kang-ho|Truth and uncertainty
+2006|The Host|H|Song Kang-ho|Family and society
+2009|Mother|T|Kim Hye-ja|Love and guilt
+2013|Snowpiercer|S|Chris Evans|Class and resistance
+2017|Okja|V|Ahn Seo-hyun|Compassion and commerce
+2019|Parasite|T|Song Kang-ho|Class and inequality
+2025|Mickey 17|S|Robert Pattinson|Identity and exploitation
+@Alejandro González Iñárritu|Mexico/US
+2000|Amores Perros|D|Gael García Bernal|Chance and consequences
+2003|21 Grams|D|Sean Penn|Loss and redemption
+2006|Babel|D|Brad Pitt|Miscommunication and humanity
+2010|Biutiful|D|Javier Bardem|Mortality and family
+2014|Birdman|D|Michael Keaton|Identity and art
+2015|The Revenant|V|Leonardo DiCaprio|Survival and revenge
+2022|Bardo, False Chronicle of a Handful of Truths|D|Daniel Giménez Cacho|Memory and identity
+@Guillermo del Toro|Mexico/US
+1993|Cronos|H|Federico Luppi|Immortality and innocence
+1997|Mimic|H|Mira Sorvino|Science and consequences
+2001|The Devil's Backbone|H|Marisa Paredes|War and memory
+2002|Blade II|A|Wesley Snipes|Alliance and survival
+2004|Hellboy|F|Ron Perlman|Identity and belonging
+2006|Pan's Labyrinth|F|Ivana Baquero|Fantasy and resistance
+2008|Hellboy II: The Golden Army|F|Ron Perlman|Humanity and loyalty
+2013|Pacific Rim|S|Charlie Hunnam|Teamwork and survival
+2015|Crimson Peak|H|Mia Wasikowska|Secrets and romance
+2017|The Shape of Water|F|Sally Hawkins|Love and acceptance
+2022|Guillermo del Toro's Pinocchio|N|Gregory Mann|Love and mortality
+@Pedro Almodóvar|Spain
+1988|Women on the Verge of a Nervous Breakdown|C|Carmen Maura|Love and independence
+1990|Tie Me Up! Tie Me Down!|D|Victoria Abril|Obsession and relationships
+1991|High Heels|D|Marisa Paredes|Family and identity
+1995|The Flower of My Secret|D|Marisa Paredes|Grief and creativity
+1999|All About My Mother|D|Cecilia Roth|Motherhood and identity
+2002|Talk to Her|D|Javier Cámara|Loneliness and connection
+2004|Bad Education|D|Gael García Bernal|Memory and deception
+2006|Volver|D|Penélope Cruz|Family and secrets
+2009|Broken Embraces|D|Penélope Cruz|Love and betrayal
+2011|The Skin I Live In|T|Antonio Banderas|Identity and control
+2019|Pain and Glory|D|Antonio Banderas|Art and memory
+@Jean-Pierre Jeunet|France
+1991|Delicatessen|C|Dominique Pinon|Love and absurdity
+1995|The City of Lost Children|F|Ron Perlman|Dreams and adventure
+1997|Alien Resurrection|S|Sigourney Weaver|Identity and survival
+2001|Amélie|R|Audrey Tautou|Kindness and love
+2004|A Very Long Engagement|R|Audrey Tautou|Hope and devotion
+2009|Micmacs|C|Dany Boon|Ingenuity and justice
+2013|The Young and Prodigious T.S. Spivet|V|Kyle Catlett|Curiosity and family
+@Richard Linklater|US
+1990|Slacker|C|Richard Linklater|Youth and wandering
+1993|Dazed and Confused|C|Jason London|Youth and freedom
+1995|Before Sunrise|R|Ethan Hawke|Connection and possibility
+2001|Waking Life|N|Wiley Wiggins|Dreams and philosophy
+2003|School of Rock|M|Jack Black|Creativity and mentorship
+2004|Before Sunset|R|Julie Delpy|Time and longing
+2006|A Scanner Darkly|S|Keanu Reeves|Identity and surveillance
+2013|Before Midnight|R|Ethan Hawke|Love and reality
+2014|Boyhood|D|Ellar Coltrane|Growing up and change
+2016|Everybody Wants Some!!|C|Blake Jenner|Friendship and youth
+2023|Hit Man|C|Glen Powell|Identity and reinvention
+@Coen Brothers|US
+1984|Blood Simple|T|John Getz|Jealousy and chance
+1987|Raising Arizona|C|Nicolas Cage|Family and absurdity
+1990|Miller's Crossing|T|Gabriel Byrne|Loyalty and power
+1991|Barton Fink|D|John Turturro|Creativity and isolation
+1996|Fargo|T|Frances McDormand|Greed and consequences
+1998|The Big Lebowski|C|Jeff Bridges|Chance and absurdity
+2000|O Brother, Where Art Thou?|V|George Clooney|Journey and redemption
+2007|No Country for Old Men|T|Javier Bardem|Fate and morality
+2009|A Serious Man|C|Michael Stuhlbarg|Uncertainty and faith
+2010|True Grit|V|Hailee Steinfeld|Resolve and justice
+2013|Inside Llewyn Davis|M|Oscar Isaac|Art and struggle
+@Greta Gerwig|US
+2017|Lady Bird|D|Saoirse Ronan|Family and identity
+2019|Little Women|D|Saoirse Ronan|Sisterhood and ambition
+2023|Barbie|C|Margot Robbie|Identity and expectations
+@Damien Chazelle|US
+2009|Guy and Madeline on a Park Bench|M|Jason Palmer|Music and connection
+2014|Whiplash|M|Miles Teller|Ambition and obsession
+2016|La La Land|M|Emma Stone|Dreams and romance
+2018|First Man|P|Ryan Gosling|Exploration and grief
+2022|Babylon|D|Margot Robbie|Fame and change
+@George Miller|Australia
+1979|Mad Max|A|Mel Gibson|Justice and survival
+1981|Mad Max 2: The Road Warrior|A|Mel Gibson|Survival and freedom
+1985|Mad Max Beyond Thunderdome|A|Mel Gibson|Power and community
+1987|The Witches of Eastwick|F|Cher|Desire and autonomy
+1992|Lorenzo's Oil|D|Susan Sarandon|Family and perseverance
+1998|Babe: Pig in the City|V|Magda Szubanski|Kindness and courage
+2006|Happy Feet|N|Elijah Wood|Individuality and belonging
+2015|Mad Max: Fury Road|A|Charlize Theron|Freedom and solidarity
+2022|Three Thousand Years of Longing|F|Tilda Swinton|Storytelling and desire
+2024|Furiosa: A Mad Max Saga|A|Anya Taylor-Joy|Survival and identity
+@Agnès Varda|France
+1955|La Pointe Courte|D|Philippe Noiret|Relationships and community
+1962|Cléo from 5 to 7|D|Corinne Marchand|Time and self-discovery
+1965|Le Bonheur|D|Jean-Claude Drouot|Happiness and consequences
+1977|One Sings, the Other Doesn't|D|Thérèse Liotard|Friendship and autonomy
+1985|Vagabond|D|Sandrine Bonnaire|Freedom and isolation
+1991|Jacquot de Nantes|D|Philippe Maron|Childhood and cinema
+@Michael Curtiz|US
+1942|Casablanca|R|Humphrey Bogart|Love and sacrifice
+@Victor Fleming|US
+1939|The Wizard of Oz|F|Judy Garland|Home and courage
+1939|Gone with the Wind|P|Vivien Leigh|Love and upheaval
+@Robert Wise|US
+1961|West Side Story|M|Natalie Wood|Love and prejudice
+1965|The Sound of Music|M|Julie Andrews|Family and music
+@George Lucas|US
+1977|Star Wars: A New Hope|S|Mark Hamill|Hope and rebellion
+@The Wachowskis|US
+1999|The Matrix|S|Keanu Reeves|Reality and freedom
+@Frank Darabont|US
+1994|The Shawshank Redemption|D|Tim Robbins|Hope and friendship
+1999|The Green Mile|D|Tom Hanks|Compassion and injustice
+@John G. Avildsen|US
+1976|Rocky|D|Sylvester Stallone|Perseverance and dignity
+@Aditya Chopra|India · Hindi
+1995|Dilwale Dulhania Le Jayenge|R|Shah Rukh Khan|Love and tradition
+@M. Night Shyamalan|US
+1999|The Sixth Sense|T|Bruce Willis|Grief and perception

@@ -1,0 +1,222 @@
+{
+  "Air filter": {
+    "topic": "Air filter",
+    "author": "BruceBlaus",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HEPA_Filter.png",
+    "width": 1024,
+    "height": 768,
+    "alt": "Air filter",
+    "url": "assets/repair-air-filter.jpg"
+  },
+  "Clothes dryer": {
+    "topic": "Clothes dryer",
+    "author": "Baron Maddock",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Whirlpool_Cabrio_Dryer.jpg",
+    "width": 780,
+    "height": 980,
+    "alt": "Clothes dryer",
+    "url": "assets/repair-clothes-dryer.jpg"
+  },
+  "Drywall": {
+    "topic": "Drywall",
+    "author": "Timothyjosephwood",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Drywall_and_tools.jpg",
+    "width": 1180,
+    "height": 855,
+    "alt": "Drywall",
+    "url": "assets/repair-drywall.jpg"
+  },
+  "House": {
+    "topic": "House",
+    "author": "John Chang",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Katsura_Imperial_Villa_in_Spring.jpg",
+    "width": 1180,
+    "height": 885,
+    "alt": "House",
+    "url": "assets/repair-house.jpg"
+  },
+  "Hinge": {
+    "topic": "Hinge",
+    "author": "Infrogmation of New Orleans",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carrollton_New_Orleans_hinge_brass_inside.jpg",
+    "width": 735,
+    "height": 980,
+    "alt": "Hinge",
+    "url": "assets/repair-hinge.jpg"
+  },
+  "Dishwasher": {
+    "topic": "Dishwasher",
+    "author": "No machine-readable author provided. Piotrus assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dishwasher_with_dishes.JPG",
+    "width": 1180,
+    "height": 885,
+    "alt": "Dishwasher",
+    "url": "assets/repair-dishwasher.jpg"
+  },
+  "Gardening": {
+    "topic": "Gardening",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cementerio,_Tulc%C3%A1n,_Ecuador,_2015-07-21,_DD_60.JPG",
+    "width": 750,
+    "height": 980,
+    "alt": "Gardening",
+    "url": "assets/repair-gardening.jpg"
+  },
+  "Carpentry": {
+    "topic": "Carpentry",
+    "author": "Alfred T. Palmer",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:PalmercarpenterA.jpg",
+    "width": 752,
+    "height": 980,
+    "alt": "Carpentry",
+    "url": "assets/repair-carpentry.jpg"
+  },
+  "Kitchen": {
+    "topic": "Kitchen",
+    "author": "RadioFan ( talk )",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Julie_child_kitchen.jpg",
+    "width": 1180,
+    "height": 489,
+    "alt": "Kitchen",
+    "url": "assets/repair-kitchen.jpg"
+  },
+  "Smoke detector": {
+    "topic": "Smoke detector",
+    "author": "Tumi-1983",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Smoke_detector.JPG",
+    "width": 1180,
+    "height": 786,
+    "alt": "Smoke detector",
+    "url": "assets/repair-smoke-detector.jpg"
+  },
+  "Screwdriver": {
+    "topic": "Screwdriver",
+    "author": "Fcb981 at English Wikipedia",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Screw_Driver_display.jpg",
+    "width": 1180,
+    "height": 423,
+    "alt": "Screwdriver",
+    "url": "assets/repair-screwdriver.jpg"
+  },
+  "Lawn mower": {
+    "topic": "Lawn mower",
+    "author": "Staff Sgt. Brian Jopek",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Lawn_Mowing_DVIDS119604.jpg",
+    "width": 1180,
+    "height": 790,
+    "alt": "Lawn mower",
+    "url": "assets/repair-lawn-mower.jpg"
+  },
+  "Plumbing": {
+    "topic": "Plumbing",
+    "author": "Tjmhay at English Wikipedia",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Pipes_various.jpg",
+    "width": 1180,
+    "height": 790,
+    "alt": "Plumbing",
+    "url": "assets/repair-plumbing.jpg"
+  },
+  "Plunger": {
+    "topic": "Plunger",
+    "author": "M.Minderhoud",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Plopper.jpg",
+    "width": 735,
+    "height": 980,
+    "alt": "Plunger",
+    "url": "assets/repair-plunger.jpg"
+  },
+  "Toilet": {
+    "topic": "Toilet",
+    "author": "Amin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toilet_photo.jpg",
+    "width": 797,
+    "height": 980,
+    "alt": "Toilet",
+    "url": "assets/repair-toilet.jpg"
+  },
+  "Paint roller": {
+    "topic": "Paint roller",
+    "author": "Photocapy",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Farbroller.jpg",
+    "width": 500,
+    "height": 375,
+    "alt": "Paint roller",
+    "url": "assets/repair-paint-roller.jpg"
+  },
+  "Woodworking": {
+    "topic": "Woodworking",
+    "author": "Sofia Ek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ing%C3%A5_hembygdsmuseum_Gammelg%C3%A5rden_09.jpg",
+    "width": 1180,
+    "height": 786,
+    "alt": "Woodworking",
+    "url": "assets/repair-woodworking.jpg"
+  },
+  "Toolbox": {
+    "topic": "Toolbox",
+    "author": "5Diraptor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22site_toolbox_Armorgard_TuffBank_London_construction_site_20_November_2019.jpg%22.jpg",
+    "width": 1180,
+    "height": 786,
+    "alt": "Toolbox",
+    "url": "assets/repair-toolbox.jpg"
+  },
+  "Tile": {
+    "topic": "Tile",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alban_chambon,_decorazione_in_marmo_e_ceramica,_dal_castello_reale_delle_ardenne,_houyet,_1905_ca._02.jpg",
+    "width": 980,
+    "height": 980,
+    "alt": "Tile",
+    "url": "assets/repair-tile.jpg"
+  },
+  "House painter and decorator": {
+    "topic": "House painter and decorator",
+    "author": "Jorge Royan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:House_painters_in_Capri_(cropped).jpg",
+    "width": 650,
+    "height": 980,
+    "alt": "House painter and decorator",
+    "url": "assets/repair-house-painter-and-decorator.jpg"
+  }
+}

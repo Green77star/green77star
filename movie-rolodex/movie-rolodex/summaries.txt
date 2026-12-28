@@ -1,0 +1,500 @@
+1|A seaside police chief joins a scientist and a fisherman to confront a dangerous shark threatening a summer resort.
+2|Ordinary people encounter strange lights and follow an inexplicable calling toward an extraordinary meeting with visitors from beyond Earth.
+3|An adventurous archaeologist races rivals to recover a legendary artifact, navigating ancient puzzles and perilous discoveries with a resourceful companion.
+4|A lonely boy befriends a stranded extraterrestrial and works with his siblings to help their remarkable visitor return home.
+5|Scientists visit an island populated by cloned dinosaurs, discovering that extraordinary scientific power cannot guarantee control over living creatures.
+6|A businessman in wartime Europe risks his fortune and position to protect Jewish people, demonstrating moral courage amid persecution.
+7|A squad undertakes a difficult wartime mission to find a fellow soldier, confronting sacrifice, loyalty, and the meaning of duty.
+8|A charismatic young imposter assumes extraordinary identities while an increasingly determined investigator follows his trail across the United States.
+9|A traveler finds himself stranded in an airport, building unexpected friendships and a surprising new life within its boundaries.
+10|A young gamer enters a sprawling virtual universe, pursuing a hidden prize while questioning who should control its future.
+11|An aspiring writer observes strangers for inspiration, becoming entangled in a manipulative friendship that blurs curiosity, trust, and danger.
+12|A man with impaired short-term memory searches for answers using fragmented clues, forcing him to question his own understanding.
+13|An experienced detective investigating a case in Alaska struggles with sleeplessness, ethical compromises, and growing doubts about his judgment.
+14|A grieving heir transforms himself into a masked protector, attempting to confront corruption and overcome the fears shaping his identity.
+15|Two rival stage magicians pursue increasingly ambitious illusions, sacrificing relationships and integrity in an obsessive contest for artistic supremacy.
+16|A masked vigilante confronts a criminal adversary who challenges his city's institutions and forces difficult choices about justice and morality.
+17|A specialist in entering dreams accepts an unusual mission, navigating layered realities while confronting painful memories of his family.
+18|As Earth becomes less habitable, a pilot joins an interstellar expedition, confronting separation, time, and humanity's uncertain future.
+19|Soldiers and civilians confront uncertainty during a wartime evacuation, united by endurance, solidarity, and the determination to reach safety.
+20|A pioneering physicist leads a transformative scientific project and subsequently confronts the political and moral consequences of his work.
+21|A young man navigating neighborhood friendships and criminal loyalties struggles to reconcile his ambitions with guilt and personal responsibility.
+22|An isolated New York taxi driver becomes increasingly alienated, revealing the troubling relationship between loneliness, resentment, and urban life.
+23|A talented boxer achieves professional success while jealousy, insecurity, and destructive behavior undermine his closest relationships outside the ring.
+24|An aspiring comedian pursues celebrity recognition with increasingly desperate determination, exposing the uneasy relationship between fame and personal fulfillment.
+25|A young man enters organized crime, discovering its seductive glamour alongside betrayal, escalating danger, and the consequences of his choices.
+26|A skilled casino manager navigates friendship, ambition, and unstable relationships as the world of organized gambling begins unraveling around him.
+27|A young man returns to nineteenth-century New York, confronting rival neighborhood factions and the complicated inheritance of family identity.
+28|An undercover officer and a criminal informant lead parallel secret lives, testing loyalty and identity within competing institutions.
+29|An orphan living inside a railway station discovers a mechanical mystery that connects his life to early cinematic history.
+30|An aging man reflects on decades of criminal associations, complicated friendships, and the personal cost of his loyalties.
+31|A woman leaves her familiar domestic life and embarks on a road journey, meeting strangers while questioning independence and responsibility.
+32|A powerful family's youngest son is drawn into its criminal business, confronting conflicting loyalties, ambition, and the burden of inheritance.
+33|Parallel family histories explore the rise of an immigrant patriarch and his son's increasingly troubled efforts to preserve power.
+34|A surveillance specialist becomes haunted by the implications of a recording, questioning professional detachment, privacy, and his own responsibility.
+35|A soldier journeys through a disturbing wartime landscape, confronting the erosion of morality, authority, and humanity during conflict.
+36|Teenagers divided by class navigate loyalty, vulnerability, and conflict, finding unexpected connections across the boundaries separating their communities.
+37|A restless teenager idolizes his older brother, struggling to define himself amid the pressures of reputation and youthful rebellion.
+38|A woman revisits her teenage years and considers whether different choices could change the relationships and life she knows.
+39|A supernatural figure's longing for lost love draws several people into a gothic world of desire, devotion, and dangerous secrets.
+40|An inexperienced lawyer takes on a powerful insurance company, discovering the human stakes behind legal strategy and professional ambition.
+41|An ordinary man is unexpectedly caught in an espionage mystery, attempting to clear his name while uncovering hidden intrigue.
+42|A young traveler searches for a missing woman aboard a train, discovering that fellow passengers conceal surprising secrets.
+43|A young bride arrives at a grand estate, struggling with the shadow of her husband's first wife and unsettling mysteries.
+44|A teenager's admiration for her visiting uncle gives way to troubling suspicions, threatening the tranquility of her close-knit family.
+45|A woman undertakes a dangerous intelligence assignment, where romance and loyalty complicate her increasingly precarious relationship with an agent.
+46|A chance conversation between strangers develops into a disturbing entanglement, challenging one man's efforts to reclaim his ordinary life.
+47|A photographer confined to his apartment observes neighboring lives, becoming increasingly convinced that a troubling mystery is unfolding nearby.
+48|A retired detective investigates a mysterious woman, finding himself caught between desire, memory, illusion, and his deepest fears.
+49|An advertising executive is mistaken for another man, embarking on an unexpected adventure involving espionage, romance, and mistaken identity.
+50|A traveler seeks shelter at an isolated motel, where unsettling secrets and psychological suspense gradually transform her ordinary journey.
+51|A carefully organized robbery unravels through unforeseen circumstances, revealing the fragility of elaborate plans and the influence of chance.
+52|An officer challenges military authority after his soldiers face injustice, placing conscience and human dignity above institutional pressure.
+53|An enslaved gladiator becomes a leader in a historic struggle for freedom, solidarity, and dignity against Roman oppression.
+54|A middle-aged man's fixation on a young girl exposes manipulation, moral corruption, and the harm concealed beneath his self-justifying perspective.
+55|A satirical crisis brings military and political leaders together, exposing absurdity, miscommunication, and dangerously irrational attitudes toward global power.
+56|Human evolution and space exploration intersect in a mysterious cosmic journey, questioning intelligence, technology, and humanity's place in existence.
+57|A rebellious young man's behavior and subsequent treatment raise disturbing questions about personal choice, punishment, and society's methods of control.
+58|An Irish adventurer pursues status in eighteenth-century society, where romance, chance, and social ambition shape his fluctuating fortunes.
+59|A family's isolated winter stay in a remote hotel becomes increasingly unsettling as psychological pressures and supernatural elements intensify.
+60|Young recruits endure military training and experience warfare, revealing the psychological and moral costs of institutional conditioning and conflict.
+61|Two military officers sustain a long rivalry, driven by pride and an increasingly irrational understanding of honor and duty.
+62|A commercial spacecraft crew encounters a terrifying unknown organism, struggling to survive while corporate interests complicate their dangerous predicament.
+63|A detective in a futuristic city hunts artificial humans, questioning memory, mortality, empathy, and the boundaries of human identity.
+64|A young hero and his companions journey through a magical world, confronting darkness and attempting to restore threatened natural harmony.
+65|Two women embark on a road trip that becomes a dramatic search for freedom, friendship, and control over their lives.
+66|A betrayed Roman general becomes a gladiator, seeking justice while navigating political ambition, personal loss, and the loyalty of others.
+67|A group of soldiers confronts the human costs of a difficult military operation, striving to support and protect one another.
+68|A blacksmith journeys to medieval Jerusalem, confronting religious conflict and discovering the importance of coexistence, integrity, and compassion.
+69|An astronaut stranded on Mars relies on ingenuity, scientific knowledge, and international cooperation while awaiting an uncertain rescue.
+70|Conflicting accounts of a medieval dispute reveal how honor, gender, power, and social expectations shape perceptions of truth.
+71|A woman discovers her unexpected significance in a future conflict, as a protector and a relentless machine pursue her.
+72|A survivor returns to a distant colony, confronting terrifying creatures while forming a powerful protective bond with a young girl.
+73|An underwater crew encounters extraordinary phenomena during a demanding rescue mission, forcing them to confront fear and reconsider human conflict.
+74|A reprogrammed machine protects a young boy and his mother, raising questions about responsibility, choice, and humanity's technological future.
+75|A secret agent's double life creates unexpected complications in his marriage, bringing espionage and domestic relationships into amusing collision.
+76|Two young people from different social backgrounds fall in love aboard an ill-fated ocean liner, testing courage and devotion.
+77|A former Marine enters an alien culture through a remote body, discovering a deeper connection to nature, community, and loyalty.
+78|A family seeks refuge among an ocean-dwelling community, learning unfamiliar ways of life while confronting threats to their new home.
+79|A failed robbery leaves a group of criminals questioning each other's identities and loyalties as suspicion consumes their fragile alliance.
+80|Interconnected stories of criminals and ordinary encounters explore chance, unexpected consequences, humor, and moments of personal redemption.
+81|A flight attendant becomes entangled in competing criminal schemes and uses resourcefulness to regain control over her complicated circumstances.
+82|A former assassin embarks on a stylized quest for revenge, confronting members of her former team along the way.
+83|A determined woman continues confronting her past, discovering the personal histories and emotional complications underlying her pursuit of revenge.
+84|A group of women encounter a threatening stranger, navigating danger and demonstrating resilience in a stylized exploitation-film homage.
+85|An alternate-history wartime story follows intersecting efforts to resist Nazi rule, blending dark satire, suspense, and cinematic fantasy.
+86|A formerly enslaved man partners with a bounty hunter to seek freedom for his wife in a deeply unjust society.
+87|Strangers shelter together during a snowstorm, where prejudice, hidden motives, and conflicting stories gradually erode their temporary sense of safety.
+88|A fading actor and his stunt double navigate a changing Hollywood landscape, exploring friendship, uncertainty, and the mythology of cinema.
+89|Two detectives pursue a disturbing criminal investigation, confronting moral questions and contrasting perspectives on human nature and professional responsibility.
+90|A wealthy businessman receives an unusual birthday experience that gradually disrupts his sense of control, trust, and reality.
+91|An alienated office worker encounters a charismatic stranger, becoming drawn into an underground community that challenges his identity and values.
+92|A mother and daughter shelter inside a secure room while intruders challenge their resourcefulness, trust, and determination to survive.
+93|Investigators and journalists become consumed by an unresolved criminal mystery, examining how uncertainty and obsession reshape their personal lives.
+94|A man experiences aging in reverse, forming relationships that reveal the bittersweet effects of time, love, and inevitable separation.
+95|A university student's social networking idea becomes a global enterprise, exposing the complicated interplay of innovation, ambition, friendship, and betrayal.
+96|A journalist and an unusual investigator search for answers about a disappearance, uncovering troubling family secrets and hidden abuse.
+97|A woman's disappearance places her husband under intense scrutiny, revealing the complicated relationship between marriage, public image, and manipulation.
+98|A meticulous professional confronts unexpected consequences after an assignment goes wrong, exposing the limits of control and carefully maintained detachment.
+99|Three friends pursue an unconventional criminal adventure, where youthful aspirations, loyalty, and poorly considered plans lead to surprising consequences.
+100|An ambitious teenager pursues extracurricular excellence and an unlikely romance, discovering the painful and humorous limitations of his ambitions.
+101|An eccentric family reunites after years of separation, confronting failed dreams, old wounds, and opportunities for reconciliation.
+102|An aging oceanographer embarks on an unusual expedition, exploring grief, family connections, and the often absurd pursuit of adventure.
+103|Three estranged brothers travel across India, searching for spiritual renewal while confronting unresolved grief, resentment, and family history.
+104|A clever fox returns to his former habits, endangering his community and discovering the responsibilities that accompany family life.
+105|Two young outsiders embark on a secret adventure, challenging adult expectations while exploring innocent love and their desire for independence.
+106|A hotel concierge and his young apprentice become entangled in a colorful adventure involving friendship, loyalty, and a changing Europe.
+107|A boy journeys to an island of exiled dogs, forming unexpected alliances in a story about loyalty and belonging.
+108|An unusual gathering in a desert town becomes a layered exploration of grief, creativity, performance, and the search for meaning.
+109|A series of intimate encounters and recorded conversations expose uncomfortable truths about marriage, honesty, desire, and emotional vulnerability.
+110|A charming escaped criminal encounters a federal marshal, creating an unexpected attraction that complicates their opposing duties and choices.
+111|A determined legal assistant uncovers a community's environmental concerns, helping residents challenge powerful institutions and seek accountability.
+112|Interwoven stories examine the personal and societal costs of drug policy, addiction, enforcement, and the complexity of competing interests.
+113|A charismatic planner assembles a talented crew for an elaborate casino scheme, balancing friendship, cleverness, and personal motivation.
+114|A psychologist investigates strange phenomena aboard a space station, where memories and unresolved grief challenge his understanding of reality.
+115|A returning crew of skilled thieves confronts new rivals and obligations, turning deception and international adventures into an elaborate game.
+116|A group of friends reunites for an elaborate scheme motivated by loyalty, attempting to outwit a powerful casino proprietor.
+117|A mysterious illness spreads internationally, following families, scientists, and public institutions as they confront uncertainty, misinformation, and difficult choices.
+118|A psychiatrist becomes involved in an increasingly complex case, uncovering questions about trust, medication, professional responsibility, and manipulation.
+119|A radio personality becomes troubled by an obsessive admirer, discovering how an apparently casual relationship can become dangerously complicated.
+120|A former Confederate soldier searches for a new life, encountering companions who challenge his isolation and desire for revenge.
+121|A retired outlaw reluctantly returns to his former profession, confronting the moral weight of violence, reputation, and redemption.
+122|A photographer and a married woman share a brief connection, forcing her to weigh love against her existing family commitments.
+123|Three childhood friends reconnect through tragedy, confronting old wounds, suspicion, grief, and the enduring consequences of their shared past.
+124|An aspiring boxer finds an unlikely mentor, developing a meaningful relationship that confronts ambition, dignity, and difficult personal choices.
+125|Japanese soldiers face wartime hardship, revealing intimate perspectives on loyalty, fear, family, and humanity amid a devastating historical conflict.
+126|An isolated older veteran develops an unexpected friendship with his neighbors, challenging lifelong prejudices and finding renewed purpose.
+127|Nelson Mandela and a rugby team pursue national reconciliation through sport, illustrating leadership, shared identity, and the possibility of unity.
+128|A pilot confronts public scrutiny after an emergency landing, reflecting on experience, professional judgment, courage, and responsibility.
+129|A woman reconsiders her future after surviving an accident, drawing a friend into an unconventional exploration of life and existence.
+130|A troubled young woman confronts guilt and unexpected change, in a surreal story about responsibility, renewal, and connection.
+131|A reflective drama examines grief, memory, gender, and the lasting human effects of a real tragedy in Montreal.
+132|Twins follow their mother's final wishes, uncovering family secrets and histories that transform their understanding of identity and belonging.
+133|Families facing a child's disappearance confront uncertainty, desperation, and moral choices while a detective pursues answers.
+134|A man discovers someone who appears identical to him, leading him into an unsettling exploration of identity and perception.
+135|An idealistic agent joins an ethically ambiguous operation, confronting the murky boundaries between law, institutional power, and personal conscience.
+136|A linguist attempts to communicate with mysterious visitors, discovering that language, time, and human connection may be profoundly intertwined.
+137|A futuristic investigator uncovers a long-hidden mystery, questioning his own identity and the meaning of humanity in a fractured society.
+138|A young heir travels to a dangerous desert planet, where political rivalry and ecological significance shape his emerging destiny.
+139|A young leader joins a desert resistance movement, confronting power, prophecy, loyalty, and the consequences of his growing influence.
+140|An eccentric man travels across America searching for his beloved bicycle, discovering strange adventures and memorable characters along the way.
+141|A recently deceased couple confronts unwelcome newcomers in their home, enlisting an unpredictable spirit and creating supernatural complications.
+142|A mysterious masked crimefighter faces an unpredictable adversary, protecting a city while wrestling with the shadows of his own identity.
+143|An unconventional young man with scissors for hands enters a suburban community, finding affection alongside fear, prejudice, and misunderstanding.
+144|A masked protector confronts eccentric adversaries whose troubled pasts reflect themes of alienation, power, and the search for belonging.
+145|An optimistic filmmaker pursues his unlikely creative dreams, developing an enduring friendship while refusing to abandon his passion for cinema.
+146|An investigator visits a remote village haunted by disturbing legends, attempting to reconcile rational inquiry with superstition and mystery.
+147|A son revisits his father's extravagant tales, discovering the emotional truths hidden within a lifetime of imaginative storytelling.
+148|A kind-hearted boy visits an extraordinary candy factory, where imagination and unusual trials reveal the importance of family and character.
+149|A young woman revisits a fantastical realm, encountering eccentric allies and confronting expectations while discovering her own courage.
+150|A group of investigators encounters an absurd extraterrestrial threat, in a deliberately outrageous blend of low-budget horror and comedy.
+151|A young man's unconventional romantic life collides with supernatural chaos, creating a grotesque and darkly humorous tale of escalating mayhem.
+152|Two schoolgirls form an intense friendship and elaborate fantasy world, exploring imagination, isolation, and increasingly troubling boundaries.
+153|A man with supernatural abilities becomes involved in a mysterious investigation, confronting past grief and the strange world of ghosts.
+154|A small band undertakes a perilous journey to safeguard a powerful object, discovering courage and enduring fellowship amid growing darkness.
+155|Separated companions continue their difficult journeys, finding unlikely allies and defending hope while a powerful threat grows around them.
+156|Companions face the final challenges of an epic quest, testing friendship, sacrifice, courage, and the possibility of restoring peace.
+157|An aspiring actress joins a mysterious expedition and encounters a remarkable creature, revealing humanity's conflicting responses to beauty and wonder.
+158|A young girl's family struggles with loss, while a fantastical perspective explores grief, memory, justice, and the possibility of healing.
+159|A reluctant hobbit joins a company of dwarves, embarking on an unexpected adventure filled with magical encounters and personal discovery.
+160|A resourceful thief investigates a mysterious castle, encountering a young woman whose predicament draws him into an elaborate adventure.
+161|A compassionate princess explores a damaged world, seeking understanding between humans and nature amid fear, conflict, and ecological uncertainty.
+162|Two young adventurers search for a legendary floating city, discovering friendship, technological mysteries, and the dangers of unchecked ambition.
+163|Two sisters explore their new countryside home, befriending magical forest creatures while navigating family worries with curiosity and wonder.
+164|A young witch leaves home to establish her independence, learning confidence, friendship, and the challenges of finding meaningful work.
+165|An unconventional pilot navigates adventures above the Adriatic, exploring honor, friendship, freedom, and memories of a changing past.
+166|A young traveler becomes involved in a conflict between industry and nature, attempting to understand competing needs and restore balance.
+167|A young girl enters a mysterious spirit world, confronting challenges that teach her courage, resourcefulness, compassion, and personal identity.
+168|A young woman transformed by a curse encounters a mysterious wizard, discovering love and courage amid a fantastical wartime landscape.
+169|A magical fish befriends a young boy, creating extraordinary changes in their seaside world and exploring friendship across different realities.
+170|An aspiring aircraft designer pursues his dreams, navigating love and artistic ambition alongside the complicated consequences of technological innovation.
+171|A grieving boy enters a surreal world, encountering strange beings and confronting loss, imagination, and the choices that shape his future.
+172|A compassionate doctor treats a troubled young man, exploring illness, dignity, moral responsibility, and the fragile possibilities of redemption.
+173|A young detective searches for a missing weapon, confronting personal responsibility and the difficult circumstances of people around him.
+174|Conflicting testimonies about a troubling event reveal the complexities of memory, self-interest, perception, and the elusive nature of truth.
+175|An aging civil servant confronting mortality searches for a meaningful purpose, finding renewed determination through a modest community project.
+176|Villagers enlist wandering warriors to help protect their community, testing solidarity, courage, sacrifice, and the boundaries of social class.
+177|A warrior encounters a prophecy that fuels ambition, leading to tragic consequences in a haunting adaptation of Shakespearean themes.
+178|Two unlikely travelers become involved in a secret journey, discovering loyalty and adventure while helping a princess navigate danger.
+179|A wandering warrior arrives in a divided town, using wit and strategic judgment to confront competing criminal factions.
+180|A businessman faces an agonizing moral dilemma when a crime threatens an innocent family, exposing class divisions and responsibility.
+181|An aging warlord divides his domain among his sons, unleashing rivalry and tragic consequences in a sweeping exploration of power.
+182|A married couple's strained journey reveals memories, misunderstandings, and the emotional complexities underlying relationships and personal dissatisfaction.
+183|Interconnected romantic entanglements unfold during a summer gathering, where wit, desire, jealousy, and social conventions create unexpected outcomes.
+184|A medieval knight confronts mortality and uncertainty, seeking meaning and faith in a world shadowed by suffering and change.
+185|An elderly professor travels to receive an honor, revisiting memories and dreams that prompt reflection on relationships and regret.
+186|A family's secluded gathering becomes emotionally fraught, exploring mental distress, faith, intimacy, and the difficulty of truly understanding others.
+187|A small-town pastor struggles with spiritual doubt, confronting loneliness and the emotional demands of offering comfort to others.
+188|A nurse cares for a silent actress, forming an enigmatic relationship that challenges boundaries between identity, language, and perception.
+189|A couple attempts to preserve ordinary life amid wartime upheaval, confronting moral compromises and the fragility of intimacy.
+190|Three sisters gather during a family illness, confronting memories, emotional distance, vulnerability, and their complicated need for connection.
+191|Two children experience joy and hardship within an extended family, navigating imagination, adult authority, and the mysteries of growing up.
+192|A traveling theatrical troupe welcomes a young performer, exposing the bittersweet relationship between ambition, affection, and the realities of show business.
+193|A young bride's fascination with romantic entertainment leads to comic misunderstandings, exposing the gulf between fantasy and everyday relationships.
+194|A group of young friends drifts through provincial life, confronting stalled ambitions, friendship, and the challenges of growing into adulthood.
+195|A gentle young woman travels with a rough itinerant performer, discovering moments of compassion amid loneliness and hardship.
+196|An optimistic woman searches for love and dignity through a series of disappointments, demonstrating enduring resilience in an unforgiving world.
+197|A journalist navigates Rome's glamorous social world, experiencing fame, desire, and moral emptiness while searching for genuine meaning.
+198|A director facing creative paralysis revisits memories, fantasies, and relationships, exploring artistic identity and the pressures of making cinema.
+199|A woman confronts personal uncertainty through vivid visions and memories, gradually exploring independence beyond the demands of her marriage.
+200|A nostalgic portrait of provincial adolescence blends eccentric community life, youthful discovery, political atmosphere, and the shaping power of memory.
+201|Two aging performers reunite for a television appearance, reflecting on friendship, artistic dignity, and changing values in popular entertainment.
+202|An insurance salesman becomes entangled in a seductive scheme, exposing the destructive possibilities of greed, desire, and misplaced trust.
+203|A writer struggles with alcohol dependence, navigating painful setbacks and confronting the effects of addiction on creativity and relationships.
+204|A struggling screenwriter becomes involved with a reclusive former film star, exposing Hollywood's illusions of celebrity, ambition, and relevance.
+205|An ambitious journalist exploits a human crisis for publicity, challenging audiences to consider media responsibility, ambition, and public spectacle.
+206|Prisoners in a wartime camp confront suspicion and survival, as uncertainty about loyalty threatens their strained community.
+207|A chauffeur's daughter returns from Paris transformed, becoming involved with two wealthy brothers whose expectations about love and class differ.
+208|A married man spends a summer alone in the city, where temptation and imagination complicate his understanding of fidelity.
+209|A distinguished lawyer defends an accused man in a courtroom case filled with surprising testimony, competing loyalties, and unexpected reversals.
+210|Two musicians disguise themselves and join a touring band, creating a lively comedy about identity, romance, friendship, and improvisation.
+211|An ambitious employee lends his apartment to colleagues, discovering that professional advancement can conflict with integrity and genuine affection.
+212|Two married strangers form a quiet attachment during ordinary railway encounters, confronting tenderness, longing, and the constraints of responsibility.
+213|A young orphan receives unexpected opportunities, navigating class, ambition, mysterious benefactors, and the lessons of love and self-knowledge.
+214|A vulnerable orphan navigates an unforgiving city, encountering exploitation and kindness while searching for a place of safety and belonging.
+215|A young woman's secret romantic relationship leads to a troubling mystery, revealing tensions between social expectations and personal freedom.
+216|A pioneering aviation family confronts scientific uncertainty and personal sacrifice as engineers pursue advances in high-speed flight.
+217|A lonely American tourist in Venice encounters romance, finding renewed possibilities for independence and confronting the bittersweet nature of travel.
+218|Prisoners of war undertake a demanding construction project, exposing conflicts between duty, pride, leadership, and the absurdities of wartime expectations.
+219|A British officer becomes involved in a historic desert campaign, confronting identity, loyalty, ambition, and the complexities of imperial politics.
+220|A physician and poet experiences love, loss, and personal upheaval against the sweeping backdrop of revolution and social transformation.
+221|A British visitor's journey through colonial India exposes cultural misunderstandings, prejudice, friendship, and the fragile possibility of mutual understanding.
+222|A group of enthusiastic teenagers experiences the excitement and comic complications of a historic Beatles appearance in New York.
+223|Rival used-car businesses compete through increasingly outrageous schemes, creating a fast-paced satire of ambition, salesmanship, and entrepreneurial survival.
+224|A romance novelist travels to Colombia, where an unexpected companion helps her navigate an adventurous search and surprising romantic possibilities.
+225|A teenager accidentally travels into his parents' past, attempting to preserve his future while discovering the importance of family choices.
+226|A detective investigates a mystery involving animated characters, uncovering unexpected alliances in a imaginative world where cartoons and humans coexist.
+227|A teenager and his inventor friend navigate alternate timelines, discovering how small changes can create unpredictable consequences for their future.
+228|A young time traveler ventures into the Old West to help a friend, confronting adventure, romance, and unexpected historical complications.
+229|A kind-hearted man experiences remarkable historical moments, while his relationships and quiet perseverance reveal the unpredictability and beauty of life.
+230|A scientist pursues evidence of extraterrestrial intelligence, confronting questions about faith, proof, communication, and humanity's place in the universe.
+231|A man stranded on a remote island struggles to survive, finding resourcefulness and reflecting on hope, love, and human connection.
+232|A man falls in love with a mysterious woman whose extraordinary identity challenges conventional ideas about relationships and acceptance.
+233|A group of older friends encounters mysterious visitors, discovering unexpected vitality and confronting questions about aging, love, and mortality.
+234|A reluctant adventurer protects a special child, meeting unlikely allies and discovering courage in a magical world threatened by darkness.
+235|An extended family's everyday struggles reveal the joys, frustrations, fears, and unexpected lessons of raising children across different generations.
+236|Two Irish immigrants journey to America seeking opportunity, discovering hardship and romance while pursuing their dreams of independence and belonging.
+237|Astronauts and mission controllers collaborate under extraordinary pressure, demonstrating ingenuity, teamwork, and determination during a historic spaceflight emergency.
+238|A family faces a desperate crisis, forcing a wealthy father to make difficult choices about trust, risk, and his child's safety.
+239|An isolated character who resents a festive community learns that generosity, friendship, and belonging matter more than material celebrations.
+240|A gifted mathematician navigates professional achievement and personal challenges, finding strength through perseverance, support, and enduring human connection.
+241|A struggling boxer pursues an unlikely comeback, finding motivation in family responsibility and resilience during the hardships of economic depression.
+242|Two competitive racing drivers develop a fierce rivalry, revealing contrasting approaches to risk, discipline, excellence, and the demands of competition.
+243|A group of friends becomes entangled in a chaotic criminal scheme, where debt, coincidence, and misunderstandings produce increasingly comic complications.
+244|An unlikely collection of characters pursues a valuable diamond and boxing schemes, creating a fast-moving comedy of greed and chance.
+245|A gambler becomes involved in a dangerous rivalry, confronting deception, ego, and the psychological traps created by his own choices.
+246|London's criminal underworld is disrupted by competing schemes, with an eccentric ensemble navigating ambition, loyalty, and unexpected complications.
+247|A brilliant detective and his loyal companion investigate a mysterious conspiracy, blending deduction, adventure, friendship, and witty rivalry.
+248|A detective and his companion pursue a cunning adversary across Europe, testing their ingenuity, friendship, and ability to anticipate danger.
+249|Rival intelligence agents form an uneasy partnership, navigating espionage, style, and humor during a high-stakes international mission.
+250|A young man discovers his royal heritage, confronting a powerful ruler and learning to embrace his unexpected destiny.
+251|A resourceful young man discovers a magical lamp, exploring love, identity, friendship, and the responsibility of wielding extraordinary power.
+252|A businessman attempting to leave his criminal enterprise discovers competing schemes, shifting loyalties, and unexpected challenges to his plans.
+253|An aging tai chi teacher moves to America, where language barriers and family tensions challenge his sense of belonging.
+254|A gay Taiwanese man arranges a marriage of convenience, only to discover that his visiting parents have elaborate wedding plans.
+255|A widowed master chef and his three daughters navigate changing relationships, family traditions, and unexpected revelations over elaborate Sunday dinners.
+256|Two sisters with contrasting temperaments face financial hardship and romantic disappointment while searching for love, security, and independence in England.
+257|During a Thanksgiving weekend, two suburban families confront strained marriages, teenage experimentation, and the emotional costs of their comfortable lives.
+258|A stolen sword draws legendary warriors and a rebellious young woman into a sweeping adventure of duty, forbidden love, and freedom.
+259|A scientist's experiments awaken extraordinary physical powers, forcing him to confront painful memories, family secrets, and the consequences of anger.
+260|Two ranch hands form a profound connection, struggling for years to reconcile their private feelings with society's expectations and family responsibilities.
+261|A young woman joins a resistance plot and becomes dangerously entangled with a powerful official in wartime occupied China.
+262|A shipwreck leaves a teenager adrift with a Bengal tiger, testing his ingenuity, spiritual faith, and extraordinary capacity for survival.
+263|A boy and his sister discover the wonders and hardships of rural Bengal as their impoverished family struggles to survive.
+264|A young boy pursues education and independence, confronting the distance that develops between his ambitions and his devoted mother's expectations.
+265|An aging aristocrat clings to musical tradition and declining prestige as social change transforms the world surrounding his once magnificent estate.
+266|An aspiring writer enters an unexpected marriage, finding love and responsibility before personal tragedy challenges his relationship with his young son.
+267|A young bride is declared a goddess by her father-in-law, placing her identity and family under the weight of religious devotion.
+268|A Kolkata housewife enters the workforce, discovering confidence and independence while traditional expectations strain her marriage and family relationships.
+269|A lonely educated woman develops an emotional connection with her husband's cousin, revealing unspoken desires within a respectable Bengali household.
+270|A famous film actor confides in a journalist during a train journey, revealing the insecurities and compromises behind his public persona.
+271|Two inept musicians receive magical gifts from a ghost king, using music and ingenuity to navigate adventure and prevent conflict.
+272|Two aristocrats become absorbed in chess while colonial expansion threatens their society, exposing privilege, political complacency, and changing loyalties.
+273|A newly married woman struggles with unresolved grief and reluctantly begins discovering the kindness and complexities of her new husband.
+274|A boy fleeing hardship becomes a powerful Mumbai underworld figure, facing moral contradictions, family losses, and the consequences of loyalty.
+275|Two half-brothers clash over their father's divided family, gradually confronting shared responsibilities while rivalry complicates their personal ambitions.
+276|Two terminally ill young people meet in a hill station, discovering humor, love, and renewed meaning amid uncertain futures.
+277|A family welcomes home a daughter with developmental disabilities, confronting prejudice and discovering profound lessons in compassion, acceptance, and love.
+278|A fiercely loyal man forms a brotherhood with a powerful local leader, facing moral conflicts and painful revelations about his origins.
+279|A young bride fights to reunite with her abducted husband, discovering courage and determination against a backdrop of national conflict.
+280|An interfaith couple builds a family in Mumbai, confronting communal tensions that threaten their children and their shared hopes.
+281|Two ambitious friends become influential figures in cinema and politics, navigating rivalry, loyalty, ideology, and the personal cost of power.
+282|A young couple secretly marry and discover that everyday responsibilities, misunderstandings, and family expectations can test even passionate love.
+283|An adopted girl travels with her parents to Sri Lanka, seeking her birth mother amid a conflict that complicates their reunion.
+284|An ambitious entrepreneur builds a business empire, challenging established conventions while personal relationships and ethical questions complicate his success.
+285|A messenger enters a web of royal intrigue as rival factions compete for influence across the medieval Chola empire.
+286|Royal conspiracies, contested succession, and personal loyalties converge as the Chola dynasty faces decisive choices about its future.
+287|A government official's complicated marital history resurfaces when professional circumstances bring two important women in his life unexpectedly together.
+288|A self-sacrificing working woman supports her extended family, wrestling with personal aspirations and burdens imposed by those she loves.
+289|Unconventional relationships between two generations challenge accepted notions of age, marriage, desire, and the structure of a traditional family.
+290|A divorced woman starts rebuilding her life, encountering new affection and old manipulation as she searches for genuine independence.
+291|Two socially marginalized people develop a deep bond, seeking dignity and a fresh beginning despite the constraints of their circumstances.
+292|Educated young friends struggle with unemployment in Delhi, navigating poverty, friendship, idealism, and the frustrating gap between ambition and opportunity.
+293|A young man invents a twin brother to satisfy his traditional employer, creating escalating misunderstandings and comic romantic complications.
+294|Lovers from different linguistic and cultural backgrounds face fierce family opposition, testing their commitment in a divided social environment.
+295|A classical musician finds intellectual and emotional companionship outside his marriage, confronting artistic ambition, devotion, and the pain of betrayal.
+296|A dedicated nurse juggles family obligations and professional challenges, asserting her independence while helping others overcome hardship and prejudice.
+297|A seemingly ordinary businessman conceals a double life, driven by a personal mission against educational inequality and systemic corruption.
+298|A college student's romance with a governor's daughter draws him into political intrigue, danger, and a spirited fight for justice.
+299|An elderly freedom fighter confronts corruption in contemporary society, forcing his family to reckon with the severe consequences of his principles.
+300|A young woman falls for one of identical twins, prompting an elaborate family deception filled with romance, travel, and misunderstandings.
+301|A television journalist accepts an unexpected opportunity to govern, discovering how political corruption complicates his promise of meaningful reform.
+302|Five young friends pursue music and romance, confronting parental expectations, financial hardship, and the consequences of their impulsive decisions.
+303|A rule-abiding lawyer confronting social indifference develops fractured identities, exposing tensions between personal morality, justice, and institutional failure.
+304|A successful engineer returns home to pursue public welfare projects, finding entrenched corruption and powerful interests obstructing his ambitions.
+305|A brilliant scientist builds a humanoid robot whose evolving emotions complicate its purpose, creating unforeseen tensions involving love and responsibility.
+306|A scientist reactivates a remarkable robot to investigate mysterious technological disturbances and confront the ethical consequences of modern innovation.
+307|A dreamy village teenager navigates romantic hopes, social vulnerability, and disappointment while discovering unexpected loyalty in an overlooked companion.
+308|A young woman arrives in a rural village, developing a romance challenged by oppressive traditions and the expectations of her community.
+309|A successful man hiding a disturbing past enters a relationship that gradually exposes the dangerous secrets beneath his respectable appearance.
+310|A village schoolteacher falls for a local woman, challenging entrenched authority and traditions that threaten their hopes of building a life.
+311|Two teenagers from different religious communities fall in love, facing family pressure and social divisions in a coastal village.
+312|A village romance faces separation and difficult social expectations, leaving a young woman to navigate loyalty, longing, and uncertain promises.
+313|An older village leader forms a tender friendship with a younger woman, revealing loneliness and challenging restrictive social expectations.
+314|A principled outsider questions caste prejudice in a rural community, confronting entrenched beliefs while protecting a child and defending dignity.
+315|A devoted brother and sister face family conflicts when marriage reshapes their relationship, testing affection, loyalty, and deeply rooted expectations.
+316|A village woman confronts the devastating traditions surrounding daughters, challenging discrimination and fighting for the possibility of a different future.
+317|A young man's cherished motorcycle connects his dreams to unexpected criminal entanglements, testing his resolve and relationships in urban Chennai.
+318|A talented young rooster fighter attracts jealousy within his close-knit community, where mentorship and pride give way to bitter rivalry.
+319|Vulnerable migrant workers become entangled in an abusive justice system, confronting institutional power and desperate choices in their search for freedom.
+320|A skilled carrom player becomes involved in North Chennai's gang rivalries, navigating loyalties, survival, and changing ambitions within his community.
+321|A farmer strives to protect his family amid caste oppression, confronting painful memories and the consequences of longstanding social injustice.
+322|A newly recruited police constable becomes entangled in a conflict between authorities and activists, questioning duty, conscience, and institutional methods.
+323|The history of a resistance leader unfolds, exploring ideological commitment, personal relationships, and the uneasy relationship between authority and justice.
+324|Several strangers cross paths in Chennai, their interconnected struggles revealing urban isolation, unexpected kindness, and the fragility of everyday plans.
+325|A recently released prisoner becomes involved in a dangerous emergency, jeopardizing his long-awaited chance to reunite with his young daughter.
+326|A troubled professor takes a job at a juvenile facility, where he confronts exploitation and discovers a new sense of purpose.
+327|An investigator uncovers a hidden network through a mysterious case, exposing competing loyalties and an escalating conflict involving undercover operatives.
+328|A peaceful café owner finds his family threatened when strangers suspect he is connected to a dangerous and mysterious past.
+329|An aspiring theater artist searches for love and creative fulfillment, reflecting on formative relationships and the enduring influence of ambition.
+330|Two friends experience contrasting romantic journeys in the mountains, discovering the differences between fleeting attraction and enduring commitment.
+331|A young man struggles against poverty and social prejudice, questioning whether character is shaped by inherited circumstances or personal choices.
+332|An innocent newcomer to Bombay confronts temptation, inequality, and corruption while trying to preserve love and his own moral principles.
+333|Three childhood friends navigate an increasingly complicated love triangle, where misunderstandings and sacrifice test the strength of their enduring bonds.
+334|A clown reflects on formative loves and disappointments, balancing the emotional demands of his private life with the necessity of entertaining audiences.
+335|Two teenagers from different social classes fall in love, challenging parental expectations and conventional ideas about wealth and status.
+336|A young woman faces rejection because of her appearance, exposing tensions between superficial beauty, spiritual devotion, and the possibility of acceptance.
+337|An idealistic young man challenges oppressive traditions after his childhood friend becomes a widow, defending her dignity and chance at happiness.
+338|A mountain village woman travels to find the man she loves, confronting exploitation and hypocrisy while searching for her family's future.
+339|An abandoned child grows up under a compassionate guardian, challenging social prejudice and exposing the human cost of rigid moral judgments.
+340|A young man raised within a loving family confronts religious prejudice and questions his identity amid the upheaval surrounding Partition.
+341|A natural disaster separates a wealthy family, setting in motion interconnected lives, chance encounters, and a search for reunion.
+342|An escaped man seeks refuge in a woman's home, where conflicting accounts and unexpected discoveries complicate a suspenseful mystery.
+343|Two brothers follow opposing paths through hardship and ambition, forcing their family to confront loyalty, justice, and the moral consequences of success.
+344|Former lovers and their children navigate interconnected romances, confronting buried regrets and the tension between personal desires and family commitments.
+345|An ambitious businessman seeks to challenge the man who abandoned his mother, confronting the costs of revenge, success, and family secrets.
+346|A married man reconnects with a former love, while intertwined relationships expose the tension between desire, responsibility, and social expectations.
+347|A young woman navigates love, loss, and renewed hope as unexpected circumstances complicate her relationships with two devoted men.
+348|A woman's engagement is threatened by obsessive attention from an acquaintance, exposing the unsettling boundary between affection and possessive fixation.
+349|A dance troupe brings together three performers whose competing feelings challenge their beliefs about friendship, destiny, and true love.
+350|An Indian pilot and a Pakistani woman share a lasting connection, while separation and legal obstacles test their devotion across borders.
+351|An aspiring musician's painful romantic past resurfaces years later, complicating his new life and a young journalist's developing feelings.
+352|A small-time gangster pretends to study medicine, discovering that empathy and kindness can transform patients and challenge rigid institutional practices.
+353|A radio host inspires a lovable gangster to embrace Gandhian values, prompting humorous and heartfelt efforts to resolve contemporary problems peacefully.
+354|Three engineering students challenge competitive academic culture, discovering friendship, individuality, and the importance of pursuing meaningful work rather than conventional success.
+355|An alien stranded on Earth questions familiar religious and social customs, exposing contradictions through innocent curiosity and unexpected friendships.
+356|A famous actor's turbulent life unfolds through personal struggles, complicated friendships, family devotion, addiction, and the pressures of public scrutiny.
+357|A group of friends pursue opportunities abroad, confronting dangerous migration journeys, homesickness, and the emotional costs of leaving their community.
+358|A gifted singer navigates her relationship with deaf parents, balancing family devotion, artistic aspirations, and the transformative possibilities of love.
+359|A newly married woman searches for her former lover, discovering unexpected generosity and reconsidering the meaning of commitment and marriage.
+360|A privileged young man loses the woman he loves, descending into despair while two devoted women confront social constraints.
+361|A determined teacher helps a deafblind girl access language and education, creating a profound relationship built on perseverance and mutual trust.
+362|A cheerful stranger arrives in a dreamlike town and falls for a mysterious young woman waiting for another man's return.
+363|A celebrated magician living with paralysis seeks control over his future, prompting profound questions about compassion, dignity, and friendship.
+364|Two lovers from feuding communities pursue their romance, challenging inherited hostility while navigating family loyalty and the consequences of rivalry.
+365|A renowned warrior falls in love with a princess, provoking tensions within his household and the political world surrounding him.
+366|A legendary queen becomes central to competing claims of honor and power, confronting overwhelming pressures within a sweeping historical drama.
+367|A young woman forced into exploitation builds influence within Mumbai's red-light district, advocating dignity and rights for marginalized women.
+368|A young student with a troubled past attempts a fresh start at law college, where friendship and responsibility challenge his reputation.
+369|A loyal young man protects a vulnerable woman while his past reveals complicated relationships and a fierce commitment to justice.
+370|Two rival college groups unite through rugby, confronting a powerful outsider and discovering the value of teamwork beyond their differences.
+371|A displaced young man rises within a coastal community while searching for his family, confronting exploitation and complicated loyalties.
+372|A small-time thief discovers a surprising connection to a courageous police officer, leading him toward unexpected responsibility and personal transformation.
+373|A crafty thief encounters the realm of death, where supernatural challenges and a surprising romance complicate his return to life.
+374|A young stunt performer recalls a past life, where royal loyalties and an unfinished romance connect his destiny to the present.
+375|A murdered young man returns as a housefly, using ingenuity and determination to protect the woman he loves from danger.
+376|An adventurous young man discovers a hidden kingdom, uncovering a dramatic legacy of royal conflict, loyalty, and extraordinary courage.
+377|A prince's heritage and his family's history emerge, revealing betrayal, sacrifice, and the struggle to restore justice within a kingdom.
+378|Two fictionalized freedom fighters develop a powerful friendship amid colonial oppression, discovering conflicting missions and shared ideals of liberation.
+379|A man experiencing severe emotional distress forms a bond with his doctor, whose care challenges institutional pressures and personal boundaries.
+380|A struggling performer impersonates a woman's husband for a fee, creating comic misunderstandings and unexpectedly moving emotional complications.
+381|A lively young woman enters a photographer's life, provoking chaotic misunderstandings while gradually revealing a more complicated personal history.
+382|Two close friends fall for the same woman, setting off humorous conflicts and testing their loyalty within a picturesque village.
+383|A man's peaceful family life becomes complicated when a former lover arrives with a child, raising questions about trust and responsibility.
+384|A doctor imprisoned under colonial rule confronts injustice and human suffering while forming bonds with fellow prisoners in the islands.
+385|A Western-educated man returns to his ancestral village, where inheritance, local rivalries, and family duty challenge his modern outlook.
+386|Three financially struggling roommates receive a mistaken telephone call, setting off comic schemes and misunderstandings as they pursue sudden wealth.
+387|A web of mistaken identities, romantic confusion, and misplaced suspicions brings together strangers in an increasingly chaotic comedy of errors.
+388|A couple moves into an ancestral palace, where mysterious events prompt a psychiatrist to investigate local legends and psychological explanations.
+389|A small-time Hong Kong gangster finds his loyalties divided between a reckless friend and a woman offering a different future.
+390|A restless young man searches for his birth mother, leaving a trail of complicated relationships and unfulfilled longing behind him.
+391|Two lonely Hong Kong policemen encounter unexpected new connections, navigating heartbreak, fleeting romance, and the restless rhythms of city life.
+392|A solitary swordsman encounters travelers and mercenaries, whose intertwined stories explore memory, regret, jealousy, and the cost of lost love.
+393|Disconnected nighttime wanderers cross paths in Hong Kong, revealing their loneliness, unconventional desires, and fleeting chances for meaningful connection.
+394|Two lovers travel to Argentina hoping to repair their relationship, confronting repeated separations, longing for home, and emotional dependency.
+395|Two neighbors discover their spouses' infidelity, developing a restrained emotional intimacy while struggling with social expectations and personal boundaries.
+396|A writer revisits past relationships through memory and futuristic fiction, exploring loss, elusive intimacy, and his inability to move forward.
+397|A heartbroken woman journeys across America, meeting strangers whose stories gradually help her reconsider love, trust, and her own direction.
+398|Legendary martial artists navigate historical upheaval, professional rivalry, and unspoken affection while confronting the passing of a distinctive cultural tradition.
+399|An unemployed academic becomes consumed by neighborhood dogs, leading to absurd encounters that expose frustration, ambition, and urban social alienation.
+400|Detectives investigate a series of disturbing crimes in rural South Korea, confronting limited resources, uncertainty, and the failures of their methods.
+401|An unusual creature emerges from Seoul's river, prompting a dysfunctional family to confront danger and official indifference while seeking their daughter.
+402|A devoted mother challenges official conclusions about a crime involving her son, uncovering unsettling truths about loyalty, memory, and morality.
+403|Survivors aboard a perpetually moving train challenge a rigid class hierarchy, discovering disturbing contradictions beneath the system sustaining their existence.
+404|A young girl fights to protect her beloved genetically engineered animal, confronting corporate exploitation and the ethical complexities of food production.
+405|A financially struggling family enters the lives of a wealthy household, exposing class inequality and the precariousness of social advancement.
+406|A replaceable worker on a distant colony confronts an unexpected duplication of himself, questioning identity, exploitation, and the meaning of survival.
+407|A traffic collision links three lives in Mexico City, revealing tangled relationships, devotion to dogs, and the unpredictable consequences of choices.
+408|Three strangers become connected by tragedy, navigating grief, guilt, faith, and profound questions about mortality through an intricately fragmented narrative.
+409|Interconnected stories unfold across several countries, revealing how misunderstanding, isolation, and chance can transform lives separated by language and geography.
+410|A struggling father in Barcelona confronts declining health, difficult relationships, and moral conflicts while striving to secure his children's future.
+411|A former superhero actor attempts a theatrical comeback, wrestling with artistic legitimacy, family tensions, and his desperate longing for recognition.
+412|A wounded frontiersman struggles through harsh wilderness, driven by survival and unresolved betrayal amid the brutal realities of frontier life.
+413|A renowned journalist returns to Mexico, confronting memory, identity, family, and professional success through a surreal mixture of reality and imagination.
+414|An elderly antiques dealer discovers a mysterious device that changes his relationship with mortality, unsettling his family and attracting dangerous attention.
+415|A scientist confronts unforeseen consequences of a biological experiment as a mysterious threat emerges beneath the streets of New York.
+416|A boy arrives at an isolated wartime orphanage, uncovering unsettling secrets and confronting the lingering human consequences of violence and betrayal.
+417|A vampire hunter reluctantly cooperates with former enemies to confront a new supernatural threat, uncovering divided loyalties and dangerous secrets.
+418|A supernatural investigator confronts an ancient threat while navigating his unusual origins, friendships, and the choice between destiny and humanity.
+419|A young girl escapes into a mysterious fantasy realm while facing the harsh realities of authoritarian rule and wartime Spain.
+420|A supernatural investigator faces a hidden magical kingdom's rebellion, questioning his place within human society and his responsibilities toward others.
+421|Humanity develops giant piloted machines to confront monstrous creatures, relying on unlikely partnerships and shared sacrifice to protect civilization.
+422|An aspiring writer marries a mysterious aristocrat, discovering disturbing family secrets and supernatural presences within an isolated, decaying mansion.
+423|A lonely cleaner forms an unexpected bond with a mysterious aquatic creature, challenging institutional cruelty and finding love beyond conventional boundaries.
+424|A wooden boy brought to life discovers human complexity, mortality, and unconditional love within a darkly imaginative historical setting.
+425|An actress's romantic crisis draws friends and strangers into her apartment, producing escalating misunderstandings and exuberant discoveries about independence.
+426|An unstable former patient pursues an actress, creating a troubling relationship that explores obsession, autonomy, and the complexities of desire.
+427|A famous singer returns to her daughter's life, uncovering old grievances and complicated loyalties amid a mysterious death investigation.
+428|A successful romance novelist experiencing a personal crisis questions her creative identity, marriage, and the relationships sustaining her everyday life.
+429|A grieving mother returns to Barcelona, encountering old friends and discovering unexpected solidarity, compassion, and resilience among women.
+430|Two men develop an unusual friendship through devotion to hospitalized women, raising complex questions about loneliness, intimacy, and personal boundaries.
+431|A filmmaker encounters someone connected to his childhood, uncovering layered stories of memory, identity, exploitation, and the boundaries between truth and fiction.
+432|Women from several generations confront family secrets and unexpected events, discovering strength, affection, and humor within their shared history.
+433|A blind filmmaker revisits a passionate relationship from his past, uncovering unresolved betrayals and the links between memory and cinematic creation.
+434|A surgeon's obsession with experimental medicine entwines several lives, revealing traumatic histories and unsettling questions about identity, consent, and control.
+435|An aging filmmaker grapples with physical pain, creative uncertainty, and memories of childhood relationships, seeking reconciliation with his past.
+436|In a strange dystopian apartment building, a cheerful handyman uncovers unsettling local arrangements and develops an unexpected romantic connection.
+437|A strongman searches for a missing child in a fantastical city, encountering bizarre inventions and a scientist obsessed with dreams.
+438|A resurrected space survivor confronts a dangerous experiment aboard a research vessel, questioning her identity and alliance with its unusual passengers.
+439|A shy Parisian waitress secretly improves strangers' lives, discovering that her inventive acts of kindness might lead toward personal happiness.
+440|A determined young woman investigates her fiancé's disappearance after World War I, uncovering interconnected stories of endurance, hope, and loss.
+441|An unlucky man joins an eccentric group of outsiders, devising inventive schemes to challenge weapons manufacturers and confront personal injustice.
+442|A gifted young inventor travels across America to accept a scientific award, confronting family grief, loneliness, and the joys of discovery.
+443|A wandering series of conversations captures eccentric Austin residents, exploring unconventional beliefs, aimlessness, creativity, and the strange rhythms of ordinary life.
+444|Texas teenagers celebrate the last day of school, navigating hazing, friendship, youthful rebellion, and the uncertain possibilities of growing up.
+445|Two strangers meet on a European train and spend an evening exploring Vienna, sharing intimate conversations and discovering unexpected romantic connection.
+446|A young man drifts through dreamlike conversations, exploring consciousness, free will, reality, and philosophical questions concerning the nature of existence.
+447|A struggling musician impersonates a substitute teacher, helping a class discover confidence, teamwork, and creative expression through rock music.
+448|Two former lovers reunite in Paris, sharing a brief afternoon that forces them to confront missed opportunities and enduring emotional connection.
+449|An undercover agent becomes entangled in a drug epidemic, questioning his fractured identity, friendships, and the surveillance systems surrounding him.
+450|A long-term couple vacationing in Greece confronts accumulated frustrations, examining how intimacy and personal ambitions evolve across years of shared life.
+451|A boy grows from childhood into young adulthood, navigating changing family relationships, friendships, education, and the ordinary moments shaping his identity.
+452|College baseball players spend their final days before classes begin exploring friendship, competition, romance, and the freedom of emerging adulthood.
+453|A professor working undercover as a pretend hitman becomes romantically involved with a client, complicating his constructed identity and professional boundaries.
+454|A jealous husband's suspicions set off an increasingly tangled chain of misunderstandings, exposing greed, mistrust, and the unpredictability of human choices.
+455|A childless couple makes a reckless decision to start a family, leading to eccentric encounters and a comic reckoning with responsibility.
+456|A trusted adviser navigating rival crime factions faces competing loyalties, romantic complications, and the hidden costs of strategic manipulation.
+457|A playwright arrives in Hollywood seeking artistic success, confronting creative paralysis and increasingly unsettling encounters in a mysterious hotel.
+458|A desperate car salesman sets in motion a disastrous scheme, while a perceptive detective investigates the increasingly complicated consequences.
+459|An easygoing bowler is mistaken for a wealthy man, stumbling through an absurd mystery populated by eccentric acquaintances and unexpected complications.
+460|Three escaped prisoners journey across Depression-era Mississippi, encountering music, folklore, unexpected temptations, and comic obstacles in their search for freedom.
+461|A man who discovers abandoned money becomes entangled in a dangerous pursuit, exposing questions about chance, morality, and changing social values.
+462|A mild-mannered professor faces a series of personal and professional crises, questioning faith, fairness, and the search for meaningful explanations.
+463|A determined teenager enlists an aging marshal to pursue justice for her father's death, confronting hardship and unexpected companionship.
+464|A struggling folk musician navigates the Greenwich Village music scene, facing financial setbacks, difficult relationships, and uncertain prospects for artistic success.
+465|A spirited Sacramento teenager navigates her final year of school, negotiating family tensions, friendships, ambition, and the desire for independence.
+466|Four sisters pursue different paths through love, work, and family life, confronting societal expectations while discovering their individual creative ambitions.
+467|A doll living in a seemingly perfect world journeys into human society, questioning gender expectations, identity, and the meaning of fulfillment.
+468|A jazz musician and a young woman navigate shifting romantic relationships, expressed through intimate musical performances and everyday urban encounters.
+469|An ambitious young drummer studies under an intensely demanding instructor, confronting the personal costs of perfectionism, competition, and artistic ambition.
+470|An aspiring actress and jazz musician fall in love in Los Angeles, balancing creative dreams against the sacrifices demanded by success.
+471|An astronaut and his family navigate personal grief, uncertainty, and extraordinary professional challenges during the historic American mission to the Moon.
+472|Aspiring artists and established stars navigate Hollywood's transition to sound cinema, experiencing ambition, excess, reinvention, and the fragility of fame.
+473|A police officer struggles to protect his family and community amid increasing social breakdown, confronting personal loss and moral transformation.
+474|A solitary traveler joins a besieged community seeking safety and fuel, navigating harsh environments and the possibility of renewed human connection.
+475|A wandering survivor encounters a strange settlement and a group of isolated children, confronting competing visions of civilization, authority, and hope.
+476|Three women discover unusual powers and an enigmatic stranger, whose influence challenges their friendship and their understanding of personal freedom.
+477|Parents of a seriously ill child pursue medical research themselves, confronting scientific uncertainty, institutional resistance, and the endurance of hope.
+478|A kindhearted pig travels to a bustling city, befriending unusual animals and demonstrating courage and compassion in an unfamiliar environment.
+479|A penguin who cannot sing discovers an extraordinary talent for dancing, challenging his community's traditions and learning the value of individuality.
+480|A solitary survivor and a determined warrior join forces to seek freedom, confronting oppressive rule in a spectacular postapocalyptic wilderness.
+481|A scholar encounters a mysterious genie who recounts extraordinary stories, prompting reflections on desire, loneliness, storytelling, and the meaning of fulfillment.
+482|A young woman separated from her home navigates a harsh wasteland, developing resilience and pursuing the possibility of freedom and return.
+483|A couple examines their troubled relationship while residents of a coastal fishing village confront everyday struggles and changing social circumstances.
+484|A singer awaiting medical test results wanders Paris, reflecting on mortality, identity, and how differently she experiences the world around her.
+485|A married carpenter pursues another relationship, exposing disquieting contradictions between apparent domestic happiness, personal desire, and unquestioned social conventions.
+486|Two women sustain a friendship across years of changing relationships, exploring artistic expression, reproductive freedom, and the struggle for independence.
+487|A young drifter's life is reconstructed through encounters with strangers, revealing contrasting perspectives on freedom, isolation, and the limits of solidarity.
+488|A creative boy growing up in Nantes discovers cinema, imagination, and the enduring influence of his childhood surroundings and family.
+489|An expatriate nightclub owner encounters a former lover in wartime Morocco, confronting difficult choices between personal happiness and a greater cause.
+490|A Kansas girl travels to a magical land, finding loyal companions and discovering courage, compassion, and the enduring comfort of home.
+491|A determined Southern woman navigates war, loss, romantic entanglements, and social upheaval, struggling to preserve her family's estate and status.
+492|Two young lovers from rival New York communities confront prejudice and hostility, discovering a connection that challenges inherited divisions and expectations.
+493|A spirited governess brings music and joy to an Austrian household, where growing affection and historical upheaval challenge the family's future.
+494|A young farm boy joins a galactic rebellion, discovering extraordinary possibilities, unlikely friendships, and the responsibility that comes with courage.
+495|A computer hacker discovers a hidden reality behind ordinary existence, questioning freedom, identity, and the nature of the world he inhabits.
+496|A wrongfully imprisoned banker develops a lasting friendship with a fellow inmate, discovering resilience, dignity, and hope within a harsh institution.
+497|A prison officer encounters an inmate with mysterious abilities, prompting profound questions about compassion, injustice, mortality, and the power of kindness.
+498|An overlooked Philadelphia boxer receives an improbable opportunity, discovering inner strength, romance, and the dignity of pursuing an ambitious personal goal.
+499|Two young travelers fall in love in Europe, confronting traditional family expectations and seeking acceptance for their relationship back in India.
+500|A child psychologist develops a bond with a troubled boy, gradually discovering the unsettling nature of his experiences and their connection.
