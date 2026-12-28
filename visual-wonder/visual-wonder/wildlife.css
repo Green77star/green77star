@@ -1,0 +1,43 @@
+/* Gentle critters cross a separate, noninteractive layer. Reading controls stay usable. */
+#wildlife-stage{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:13;contain:strict;isolation:isolate}
+#wildlife-stage[hidden]{display:none!important}
+.wildlife-icon{width:24px;height:24px;object-fit:contain;filter:drop-shadow(0 1px 2px #0007)}
+.tool-button.wildlife-tool[aria-pressed=true]{background:#382d4f;border-color:#d7a9ee;color:#f1d7ff}
+.ending-bird{width:100px;height:auto;display:block;margin:0 auto 18px;filter:drop-shadow(0 8px 15px #0005)}
+.flyer{position:absolute;left:0;top:var(--flight-y);width:var(--bird-size);height:var(--bird-size);will-change:transform;filter:drop-shadow(0 2px 3px #071b2870);animation:bird-flight var(--flight-time) linear both}
+.flyer .bird-flap{position:relative;width:100%;height:100%;animation:bird-bob .82s ease-in-out infinite}
+.bird-flap img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.bird-flap .flap-up{animation:wing-up .33s steps(1,end) infinite}
+.bird-flap .flap-down{animation:wing-down .33s steps(1,end) infinite}
+.flyer.violet{filter:hue-rotate(26deg) drop-shadow(0 2px 3px #071b2870)}
+.flyer.rose{filter:hue-rotate(-24deg) drop-shadow(0 2px 3px #071b2870)}
+.flyer.reverse-flight{animation-name:bird-return}
+.flyer.reverse-flight .bird-flap{scale:-1 1}
+@keyframes bird-flight{0%{transform:translate3d(-110px,25px,0) rotate(-10deg)}25%{transform:translate3d(24vw,-26px,0) rotate(-5deg)}60%{transform:translate3d(63vw,18px,0) rotate(3deg)}100%{transform:translate3d(calc(100vw + 110px),-38px,0) rotate(-9deg)}}
+@keyframes bird-return{0%{transform:translate3d(calc(100vw + 110px),16px,0) rotate(10deg)}35%{transform:translate3d(65vw,-22px,0) rotate(3deg)}75%{transform:translate3d(24vw,12px,0) rotate(-3deg)}100%{transform:translate3d(-110px,-25px,0) rotate(6deg)}}
+@keyframes bird-bob{0%,100%{translate:0 -3px}50%{translate:0 4px}}
+@keyframes wing-up{0%{opacity:1}50%,100%{opacity:0}}
+@keyframes wing-down{0%{opacity:0}50%,100%{opacity:1}}
+.critter{position:absolute;bottom:72px;left:0;will-change:transform;filter:drop-shadow(0 4px 4px #0006)}
+.rabbit{width:clamp(60px,8vw,94px);height:clamp(60px,8vw,94px);animation:rabbit-cross 19s linear both}
+.rabbit-shape{position:relative;width:100%;height:100%;animation:rabbit-hop 19s linear both}
+.rabbit-shape img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.rabbit-body{clip-path:polygon(0 0,28% 0,28% 35%,44% 42%,49% 48%,62% 52%,78% 47%,100% 44%,100% 100%,0 100%)}
+.rabbit-head{clip-path:polygon(28% 0,100% 0,100% 48%,78% 51%,62% 56%,49% 52%,44% 46%,28% 38%);transform-origin:58% 50%;animation:rabbit-look 19s ease-in-out both}
+@keyframes rabbit-cross{0%{transform:translateX(-115px)}23%{transform:translateX(26vw)}40%{transform:translateX(26vw)}60%{transform:translateX(58vw)}72%{transform:translateX(58vw)}100%{transform:translateX(calc(100vw + 115px))}}
+@keyframes rabbit-hop{0%,4%,8%,12%,16%,20%,23%,40%,44%,48%,52%,56%,60%,72%,76%,80%,84%,88%,92%,96%,100%{transform:translateY(0) rotate(0)}2%,6%,10%,14%,18%,21.5%,42%,46%,50%,54%,58%,74%,78%,82%,86%,90%,94%,98%{transform:translateY(-13px) rotate(-4deg)}}
+@keyframes rabbit-look{0%,23%,40%,60%,72%,100%{transform:rotate(0)}27%,32%{transform:rotate(-12deg) translate(-1px,0)}35%{transform:rotate(8deg)}64%,68%{transform:rotate(-11deg)}}
+.zebra{bottom:78px;width:clamp(56px,7vw,86px);height:clamp(56px,7vw,86px);animation:zebra-cross 22s linear both}
+.zebra img{width:100%;height:100%;object-fit:contain;transform:scaleX(-1);animation:zebra-step .65s ease-in-out infinite}
+@keyframes zebra-cross{0%{transform:translateX(calc(100vw + 90px))}43%{transform:translateX(60vw)}56%{transform:translateX(60vw)}100%{transform:translateX(-100px)}}
+@keyframes zebra-step{0%,100%{translate:0 0;rotate:-1deg}50%{translate:0 -3px;rotate:1deg}}
+@media(max-width:560px){.wildlife-label{display:none}.wildlife-icon{width:22px;height:22px}.critter{bottom:78px}.ending-bird{width:75px}}
+@media(prefers-reduced-motion:reduce){#wildlife-stage{display:none!important}}
+
+/* Short, friendly read-aloud text; distinct dialogue beats for young readers. */
+.spider-fish .story-text .narrative{font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;font-weight:500;font-size:clamp(20px,2.05vw,26px);line-height:1.55;white-space:pre-line;letter-spacing:.005em}
+.spider-fish .story-text .narrative:first-letter{font-size:inherit;color:inherit;line-height:inherit}
+.spider-fish .story-text h3{font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;font-weight:800;letter-spacing:-.035em;font-size:clamp(30px,4vw,48px);color:#fff5db}
+.spider-fish .story-text .lead{font-size:1rem;letter-spacing:.06em;color:#ffdc9b}
+.spider-fish .chapter-heading h2{font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:clamp(30px,4.4vw,58px)}
+@media(max-width:560px){.spider-fish .story-text .narrative{font-size:20px;line-height:1.55}.spider-fish .story-text h3{font-size:30px}.spider-fish .chapter-heading h2{font-size:34px}}

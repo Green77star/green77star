@@ -1,0 +1,37 @@
+/* The world collection shares the same reader, while each hero has a distinctive color palette. */
+.world-adventure .cover-text{background:radial-gradient(ellipse at 12% 35%,var(--world-bg),#071923 84%)}
+.world-adventure .cover-text .eyebrow,.world-adventure .cover-text h1 em{color:var(--world-accent)}
+.world-adventure .cover-text h1{font-size:clamp(46px,6.5vw,86px);line-height:.98}
+.world-adventure .cover-text h1 em{font-size:.82em}
+.world-adventure .primary{background:var(--world-accent);color:#1a2230}
+.world-adventure .story-text .narrative{font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;font-weight:500;font-size:clamp(20px,2.05vw,26px);line-height:1.5;white-space:pre-line;letter-spacing:.005em}
+.world-adventure .story-text .narrative:first-letter{font-size:inherit;line-height:inherit;color:inherit}
+.world-adventure .story-text h3,.world-adventure .chapter-heading h2{font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;font-weight:800;letter-spacing:-.035em;color:#fff4df}
+.world-adventure .story-text h3{font-size:clamp(30px,4vw,48px)}
+.world-adventure .chapter-heading h2{font-size:clamp(30px,4.4vw,58px)}
+.world-adventure .story-text .lead{font-size:1rem;letter-spacing:.06em;color:var(--world-accent)}
+.world-adventure .chapter-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.world-adventure .credits a{color:var(--world-secondary);text-decoration:underline;text-underline-offset:3px}
+.world-adventure .credits h3{margin-top:22px}
+.wildlife-icon{width:24px;height:24px;object-fit:contain}
+.tool-button.wildlife-tool[aria-pressed=true]{background:#383447;border-color:var(--world-accent);color:var(--world-accent)}
+.ending-animal{width:95px;height:auto;display:block;margin:0 auto 15px}
+#wildlife-stage{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:13;contain:strict}
+#wildlife-stage[hidden]{display:none!important}
+.world-fly{position:absolute;left:0;top:var(--flight-y);width:clamp(45px,5.2vw,80px);height:clamp(45px,5.2vw,80px);animation:world-flight 10s linear both;filter:drop-shadow(0 3px 3px #0005);will-change:transform}
+.world-fly img{width:100%;height:100%;object-fit:contain;animation:world-fly-bob .9s ease-in-out infinite}
+.world-walk{position:absolute;left:0;bottom:76px;width:clamp(63px,7vw,100px);height:clamp(63px,7vw,100px);animation:world-walk 21s linear both;filter:drop-shadow(0 4px 4px #0005);will-change:transform}
+.world-walk img{width:100%;height:100%;object-fit:contain;animation:world-walk-bob .75s ease-in-out infinite}
+@keyframes world-flight{0%{transform:translate3d(-110px,20px,0) rotate(-6deg)}35%{transform:translate3d(33vw,-24px,0) rotate(-4deg)}70%{transform:translate3d(73vw,13px,0) rotate(4deg)}100%{transform:translate3d(calc(100vw + 110px),-18px,0) rotate(-7deg)}}
+@keyframes world-fly-bob{0%,100%{scale:1 1;translate:0 -3px}50%{scale:1 .94;translate:0 3px}}
+@keyframes world-walk{0%{transform:translateX(-115px)}26%{transform:translateX(25vw)}43%{transform:translateX(25vw)}71%{transform:translateX(66vw)}82%{transform:translateX(66vw)}100%{transform:translateX(calc(100vw + 115px))}}
+@keyframes world-walk-bob{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -3px;rotate:-2deg}}
+@media(max-width:880px){.world-adventure .chapter-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.world-adventure .cover-text h1{font-size:clamp(42px,11vw,70px)}.world-adventure .story-text .narrative{font-size:20px}.world-adventure .chapter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wildlife-label{display:none}.wildlife-icon{width:22px;height:22px}.ending-animal{width:75px}}
+@media(prefers-reduced-motion:reduce){#wildlife-stage{display:none!important}}
+.world-adventure .picture img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+.world-adventure .picture button{display:block;width:100%;height:auto}
+@media(max-width:660px){.world-adventure .cover-text{background:transparent}.world-adventure .cover h1 br:first-child{display:block}.world-adventure .cover h1{font-size:clamp(40px,11vw,66px);line-height:.98;margin-bottom:12px}.world-adventure .cover h1 em{font-size:.69em;line-height:1.03}.world-adventure .cover .tagline{font-size:clamp(17px,4.7vw,21px)}}
+.world-adventure .cover{background:radial-gradient(ellipse at 15% 36%,var(--world-bg),#071923 72%)}
+.world-adventure .cover-text{background:transparent}
+@media(min-width:661px){.world-adventure[data-story-id="kite-giraffe"] .cover-photo img,.world-adventure[data-story-id="cloud-llama"] .cover-photo img{object-position:50% 4%}}
