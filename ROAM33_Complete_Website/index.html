@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#092c30"><meta name="description" content="ROAM 33 — five vivid, 33-page AI-curated travel companions. Read mobile or landscape, explore culture, trains, food, ferries and nature."><title>ROAM 33 — AI Travel Companion</title><link rel="stylesheet" href="style.css"><script defer src="catalog.js"></script><script defer src="pc-reader.js"></script><script defer src="app.js"></script></head>
+<body>
+<header class="site-header"><button class="brand" id="homeBtn" aria-label="ROAM 33 home"><span>ROAM</span><b>33</b><small>AI Travel Companion</small></button><nav><a href="#collection" id="collectionLink">Collection</a><button class="music-btn" id="musicBtn" aria-label="Play or pause soundtrack">♫ <span id="musicLabel">Music off</span></button></nav></header>
+<main id="home">
+<section class="hero"><div class="hero-copy"><div class="eyebrow">THE WORLD, ONE COUNTRY AT A TIME</div><h1>Go further.<br><i>Feel more.</i></h1><p>Thirty-three pages. One country. A richer way to travel.</p><a class="primary" href="#collection">Choose your next journey <span>↘</span></a><div class="hero-note">Culture · landscapes · trains · ferries · local tables</div></div><div class="hero-visual" id="heroVisual" aria-label="Destinations across the ROAM 33 collection"><span class="hero-card-label">FIRST COLLECTION <strong>5 COUNTRIES</strong></span></div></section>
+<section class="collection" id="collection"><div class="intro"><div><div class="eyebrow">THE FIRST COLLECTION</div><h2>Where to next?</h2></div><p>Every country has a 33-page guide, two reading formats and its own original, culture-inspired travel soundtrack.</p></div><div id="cards" class="country-grid"></div></section>
+<section class="about"><div class="big33">33</div><div><h2>Less searching.<br>More discovering.</h2><p>Start with a visual introduction, follow the journeys, then save reliable planning links for your trip. Read on your phone, or open the widescreen guide at home.</p><p class="note">AI-curated editorial guides, not live booking or travel advice. Confirm changing schedules, prices, restaurant availability and entry requirements with the linked sources.</p></div></section>
+</main>
+<main id="reader" hidden>
+<div class="reader-tools"><button id="backBtn">← Collection</button><div id="readerCountry"></div><div class="formats" role="group" aria-label="Reading format"><button id="mobileFormat">▯ Mobile</button><button id="pcFormat">▱ PC</button></div><button id="fullScreenBtn" hidden aria-label="Enter full screen">Full screen</button><a id="downloadBtn" class="downloadBtn" download>↓ PDF</a></div>
+<div id="readerStage" class="reader-stage"><section id="page" class="book-page" aria-live="polite"></section></div>
+<div class="page-controls"><button id="prevBtn" aria-label="Previous page">←</button><div class="jump"><label for="pageSelect">Page</label><select id="pageSelect" aria-label="Jump to page"></select><span>of 33</span></div><button id="nextBtn" aria-label="Next page">→</button></div>
+</main>
+<footer><div><b>ROAM <span>33</span></b><small>AI Travel Companion · First collection · 2026</small></div><p>Photography and source credits inside each guide. Original country-inspired instrumental themes.<br>Made for curious travelers.</p></footer><audio id="audio" loop preload="none"></audio>
+</body></html>
